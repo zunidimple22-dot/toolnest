@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Social Media Resizer | ToolNest</title>
+<meta name="description" content="Resize photos for social media free: Instagram post &amp; story, YouTube thumbnail, Facebook cover, X post and LinkedIn banner presets with crop or blurred-background fit. Private, no uploads.">
+<link rel="canonical" href="https://zunidimple22-dot.github.io/toolnest/social-media-resizer.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ToolNest">
+<meta property="og:title" content="Social Media Resizer | ToolNest">
+<meta property="og:description" content="Resize photos for social media free: Instagram post &amp; story, YouTube thumbnail, Facebook cover, X post and LinkedIn banner presets with crop or blurred-background fit. Private, no uploads.">
+<meta property="og:url" content="https://zunidimple22-dot.github.io/toolnest/social-media-resizer.html">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Social Media Resizer", "url": "https://zunidimple22-dot.github.io/toolnest/social-media-resizer.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (web browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Resize photos for social media free: Instagram post & story, YouTube thumbnail, Facebook cover, X post and LinkedIn banner presets with crop or blurred-background fit. Private, no uploads."}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why does Instagram crop my photos?", "acceptedAnswer": {"@type": "Answer", "text": "Instagram displays posts in square, portrait (4:5) or landscape shapes. If your photo is a different shape, it crops the sides or top/bottom automatically. Resizing to 1080\u00d71080 here first means you control the crop instead of Instagram."}}, {"@type": "Question", "name": "Which fit style should I choose?", "acceptedAnswer": {"@type": "Answer", "text": "Use Crop to fill when your subject is in the centre and you want a clean, borderless post. Use Blurred background for group photos, screenshots and product images where cutting anything off would lose important detail."}}, {"@type": "Question", "name": "What size is best for a YouTube thumbnail?", "acceptedAnswer": {"@type": "Answer", "text": "1280\u00d7720 pixels (16:9) is YouTube's recommended thumbnail size. Prepare your image at that size here, keep faces and text away from the bottom-right corner where the video duration badge sits, then upload."}}]}]</script>
+</head>
+<body>
+<header class="site"><div class="nav">
+<a class="logo" href="index.html">Tool<span>Nest</span></a>
+<nav>
+<a href="index.html">Home</a>
+<a href="index.html#photo-studio">Photo Studio</a>
+<a href="index.html#documents-business">Documents &amp; Business</a>
+<a href="index.html#student-tools">Student Tools</a>
+<a href="blog.html">Blog</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav></div></header>
+<main class="wrap">
+<section class="panel">
+<span class="badge">Photo Studio</span>
+<h1>Social Media Resizer</h1>
+<p style="color:var(--muted)">Resize any photo to perfect Instagram, YouTube, Facebook, X and LinkedIn sizes.</p>
+<div class="drop-wrap">
+<label class="drop" id="drop" for="fileInput"><span class="big">📁</span><strong>Click to choose a photo</strong>
+<span class="drop-sub">or drag &amp; drop here — your file stays on your device</span>
+<span class="choose-btn">📷 Choose photo</span></label>
+<input type="file" class="file-input" id="fileInput" accept="image/*,.jpg,.jpeg,.png,.webp,.gif,.bmp,.heic,.heif">
+<div class="upload-error" id="uploadError" role="alert"></div>
+<p class="sample-row"><button type="button" class="sample-btn" id="sampleBtn">No photo handy? Try a sample photo</button></p>
+</div>
+<div id="controls" style="display:none">
+<label class="f">Platform size</label>
+<div class="chiprow" id="presetRow"></div>
+<label class="f">Fit style</label>
+<div class="chiprow">
+<button class="chip on" id="fitCrop">Crop to fill (no borders)</button>
+<button class="chip" id="fitBlur">Blurred background (whole photo)</button>
+</div>
+<canvas id="out" class="pad" style="cursor:default;margin-top:14px"></canvas>
+<p class="small" id="sizeInfo"></p>
+<div class="btn-row"><button class="btn" id="dlBtn">Download JPG</button></div>
+</div>
+<div class="privacy-note"><span>🔒</span><span><strong>Private by design:</strong> this tool runs 100% in your browser. Your files are never uploaded to any server and never leave your device.</span></div>
+</section>
+<div class="ad-slot">Advertisement</div>
+<section class="panel">
+<h2>About this tool</h2>
+<p>Every platform crops your photo differently, and the crop is rarely kind: heads get cut off in stories, text disappears from thumbnails, and Facebook covers slice through faces. The fix is to prepare the photo at the platform&#x27;s exact recommended size before uploading — and that is what this resizer does in one tap. Choose Instagram post or story, YouTube thumbnail, Facebook cover, X post, LinkedIn banner or Pinterest pin, and your photo is fitted to the precise pixel dimensions each platform wants.</p>
+<p>Two fit styles cover every situation. “Crop to fill” trims the photo to the exact shape with no borders — best when the subject is centred. “Blurred background” keeps the whole photo visible and fills the empty space with a soft blurred version of itself, the same trick TV news uses for vertical videos; it is perfect when nothing in the photo can be cut off, like group photos and product shots. The output is a high-quality JPG ready to upload, produced privately in your browser with no watermark and no sign-up.</p>
+<h2>How to use</h2>
+<ol><li>Click the upload box and choose your photo.</li>
+<li>Tap the platform size you need — Instagram, YouTube, Facebook, X, LinkedIn or Pinterest.</li>
+<li>Choose Crop to fill, or Blurred background if the whole photo must stay visible.</li>
+<li>Download the JPG and upload it to the platform — no surprise cropping.</li></ol>
+<h2>Features</h2>
+<ul><li>7 exact platform presets, from Instagram stories to LinkedIn banners</li>
+<li>Crop-to-fill for borderless posts, blurred-background to keep the whole photo</li>
+<li>High-quality JPG output at full recommended resolution</li>
+<li>Live preview so you see the crop before downloading</li>
+<li>Private and free — photos never leave your device</li></ul>
+</section>
+<section class="panel faq">
+<h2>Frequently asked questions</h2>
+<details><summary>Why does Instagram crop my photos?</summary><p>Instagram displays posts in square, portrait (4:5) or landscape shapes. If your photo is a different shape, it crops the sides or top/bottom automatically. Resizing to 1080×1080 here first means you control the crop instead of Instagram.</p></details>
+<details><summary>Which fit style should I choose?</summary><p>Use Crop to fill when your subject is in the centre and you want a clean, borderless post. Use Blurred background for group photos, screenshots and product images where cutting anything off would lose important detail.</p></details>
+<details><summary>What size is best for a YouTube thumbnail?</summary><p>1280×720 pixels (16:9) is YouTube&#x27;s recommended thumbnail size. Prepare your image at that size here, keep faces and text away from the bottom-right corner where the video duration badge sits, then upload.</p></details>
+</section>
+<div class="ad-slot">Advertisement</div>
+</main>
+<script>
+function fmtBytes(b){if(!b&&b!==0)return'—';if(b<1024)return b+' B';if(b<1048576)return(b/1024).toFixed(1)+' KB';return(b/1048576).toFixed(2)+' MB';}
+function downloadBlob(blob,name){var url=URL.createObjectURL(blob);var a=document.createElement('a');a.href=url;a.download=name;a.rel='noopener';document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(url);a.remove();},60000);}
+function showUploadError(msg){var boxes=document.querySelectorAll('.upload-error'),target=null;
+for(var i=0;i<boxes.length;i++){var v=boxes[i].closest?boxes[i].closest('.view'):null;
+if(!v||v.style.display!=='none'){target=boxes[i];break;}}
+if(!target&&boxes.length)target=boxes[0];
+if(target){target.textContent=msg;target.classList.add('show');}
+else alert(msg);}
+function clearUploadError(){var boxes=document.querySelectorAll('.upload-error');
+for(var i=0;i<boxes.length;i++){boxes[i].classList.remove('show');boxes[i].textContent='';}}
+function loadImageFile(file,cb){var url=URL.createObjectURL(file);var img=new Image();
+img.onload=function(){clearUploadError();cb(img,url);};
+img.onerror=function(){URL.revokeObjectURL(url);
+showUploadError('⚠ This photo could not be opened. It may be an iPhone HEIC photo or a damaged file. Please try a JPG or PNG photo instead — on iPhone you can set Settings → Camera → Formats → Most Compatible so new photos save as JPG.');};
+img.src=url;}
+function makeSamplePhoto(n,cb){var hues=[['#7ec8e3','#fdf3d8','#3a7d44'],['#f6c177','#fde8e9','#7d3a5c'],['#a8d8b9','#eef7ee','#2f5d50']];
+var c=document.createElement('canvas');c.width=900;c.height=675;var x=c.getContext('2d');var p=hues[n%hues.length];
+var g=x.createLinearGradient(0,0,0,675);g.addColorStop(0,p[0]);g.addColorStop(.62,p[1]);g.addColorStop(.63,p[2]);g.addColorStop(1,p[2]);
+x.fillStyle=g;x.fillRect(0,0,900,675);
+x.fillStyle='#ffd93d';x.beginPath();x.arc(730,130,62,0,7);x.fill();
+x.fillStyle='rgba(255,255,255,.92)';[[180,110,58],[245,95,72],[315,112,50],[520,80,44],[575,70,54]].forEach(function(cl){x.beginPath();x.arc(cl[0],cl[1],cl[2],0,7);x.fill();});
+x.fillStyle='#5b8c5a';x.beginPath();x.moveTo(0,470);x.lineTo(260,300);x.lineTo(520,470);x.closePath();x.fill();
+x.fillStyle='#47704a';x.beginPath();x.moveTo(360,470);x.lineTo(640,320);x.lineTo(900,470);x.closePath();x.fill();
+x.fillStyle='#8a5a3b';x.fillRect(120,470,26,90);x.fillStyle='#2e6b34';x.beginPath();x.arc(133,440,62,0,7);x.fill();
+x.fillStyle='#fff8ec';x.fillRect(560,455,190,130);x.fillStyle='#b5452f';
+x.beginPath();x.moveTo(540,458);x.lineTo(655,385);x.lineTo(770,458);x.closePath();x.fill();
+x.fillStyle='#5b3a29';x.fillRect(632,505,48,80);x.fillStyle='#ffe9a8';x.fillRect(585,485,36,36);x.fillRect(695,485,36,36);
+x.fillStyle='rgba(15,42,74,.88)';x.fillRect(0,600,900,75);
+x.fillStyle='#fff';x.font='bold 34px Arial,sans-serif';x.textAlign='center';
+x.fillText('ToolNest Sample Photo '+(n+1),450,648);
+c.toBlob(function(b){if(!b){cb(null);return;}
+var f;try{f=new File([b],'sample-photo-'+(n+1)+'.jpg',{type:'image/jpeg'});}
+catch(e){f=b;f.name='sample-photo-'+(n+1)+'.jpg';}
+cb(f);},'image/jpeg',0.92);}
+function setupDrop(dropId,inputId,onFile){var drop=document.getElementById(dropId),input=document.getElementById(inputId);if(!drop||!input)return;
+/* No JS input.click(): the drop zone is a <label for=inputId>, so tapping it
+   opens the gallery natively — reliable in mobile WebViews that block
+   programmatic clicks on hidden file inputs. */
+input.addEventListener('change',function(){
+var files=Array.prototype.slice.call(input.files);
+input.value='';
+if(files.length){clearUploadError();onFile(files);}});
+['dragover','dragenter'].forEach(function(e){drop.addEventListener(e,function(ev){ev.preventDefault();drop.classList.add('over');});});
+['dragleave','drop'].forEach(function(e){drop.addEventListener(e,function(ev){ev.preventDefault();drop.classList.remove('over');});});
+drop.addEventListener('drop',function(ev){var files=Array.prototype.slice.call(ev.dataTransfer.files);
+if(files.length){clearUploadError();onFile(files);}});
+var sampleBtn=document.getElementById(inputId.replace(/fileInput$/,'sampleBtn'));
+if(sampleBtn){sampleBtn.addEventListener('click',function(){
+var count=input.multiple?3:1,out=[],done=0;
+for(var i=0;i<count;i++)(function(n){makeSamplePhoto(n,function(f){
+if(f)out[n]=f;done++;
+if(done===count){var files=out.filter(Boolean);
+if(files.length){clearUploadError();onFile(files);}}});})(i);});}}
+function baseName(name){return name.replace(/\.[^.]+$/,'')||'image';}
+function copyText(text,btn){function done(){if(btn){var o=btn.textContent;btn.textContent='Copied ✓';setTimeout(function(){btn.textContent=o;},1600);}}
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(done).catch(function(){fallback();});}else fallback();
+function fallback(){var t=document.createElement('textarea');t.value=text;document.body.appendChild(t);t.select();try{document.execCommand('copy');}catch(e){}t.remove();done();}}
+
+function rr(ctx,x,y,w,h,r){r=Math.min(r,w/2,h/2);ctx.beginPath();ctx.moveTo(x+r,y);
+ctx.arcTo(x+w,y,x+w,y+h,r);ctx.arcTo(x+w,y+h,x,y+h,r);ctx.arcTo(x,y+h,x,y,r);ctx.arcTo(x,y,x+w,y,r);ctx.closePath();}
+function drawCover(ctx,img,x,y,w,h){var s=Math.max(w/img.naturalWidth,h/img.naturalHeight);
+var dw=img.naturalWidth*s,dh=img.naturalHeight*s;ctx.drawImage(img,x+(w-dw)/2,y+(h-dh)/2,dw,dh);}
+function canvasDownload(canvas,name,type,q){canvas.toBlob(function(b){if(b)downloadBlob(b,name);},type||'image/png',q);}
+</script>
+<script>
+var PRESETS=[
+{name:'Instagram Post 1080×1080',w:1080,h:1080},
+{name:'Instagram Story 1080×1920',w:1080,h:1920},
+{name:'YouTube Thumbnail 1280×720',w:1280,h:720},
+{name:'Facebook Cover 1640×924',w:1640,h:924},
+{name:'X Post 1600×900',w:1600,h:900},
+{name:'LinkedIn Banner 1584×396',w:1584,h:396},
+{name:'Pinterest Pin 1000×1500',w:1000,h:1500}];
+var curImg=null,presetIdx=0,fit='crop';
+var row=document.getElementById('presetRow');
+PRESETS.forEach(function(p,i){var b=document.createElement('button');b.className='chip';
+b.textContent=p.name;b.addEventListener('click',function(){presetIdx=i;render();});
+row.appendChild(b);});
+setupDrop('drop','fileInput',function(files){loadImageFile(files[0],function(img){
+curImg=img;document.getElementById('controls').style.display='block';render();});});
+document.getElementById('fitCrop').addEventListener('click',function(){fit='crop';render();});
+document.getElementById('fitBlur').addEventListener('click',function(){fit='blur';render();});
+function render(){if(!curImg)return;
+Array.prototype.forEach.call(row.children,function(b,i){
+b.classList.toggle('on',i===presetIdx);});
+document.getElementById('fitCrop').classList.toggle('on',fit==='crop');
+document.getElementById('fitBlur').classList.toggle('on',fit==='blur');
+var p=PRESETS[presetIdx],c=document.getElementById('out');
+c.width=p.w;c.height=p.h;var ctx=c.getContext('2d');
+if(fit==='crop'){drawCover(ctx,curImg,0,0,p.w,p.h);}
+else{ctx.save();ctx.filter='blur(40px) brightness(0.85)';
+var s=Math.max((p.w+160)/curImg.naturalWidth,(p.h+160)/curImg.naturalHeight);
+var dw=curImg.naturalWidth*s,dh=curImg.naturalHeight*s;
+ctx.drawImage(curImg,(p.w-dw)/2,(p.h-dh)/2,dw,dh);ctx.restore();ctx.filter='none';
+var s2=Math.min(p.w/curImg.naturalWidth,p.h/curImg.naturalHeight);
+var fw=curImg.naturalWidth*s2,fh=curImg.naturalHeight*s2;
+ctx.drawImage(curImg,(p.w-fw)/2,(p.h-fh)/2,fw,fh);}
+document.getElementById('sizeInfo').textContent='Output: '+p.w+' × '+p.h+' px · '+p.name;}
+document.getElementById('dlBtn').addEventListener('click',function(){
+var p=PRESETS[presetIdx];
+canvasDownload(document.getElementById('out'),
+p.name.split(' ')[0].toLowerCase()+'-'+p.w+'x'+p.h+'.jpg','image/jpeg',0.92);});
+</script>
+
+<footer class="site"><div class="foot">
+<div style="max-width:300px"><h4>ToolNest</h4><p style="font-size:.94rem">Free, fast online tools that run entirely in your browser. No sign-up, no uploads, no waiting.</p></div>
+<div><h4>Popular Tools</h4>
+<a href="passport-photo-maker.html">Passport Photo Maker</a>
+<a href="image-to-text-ocr.html">Image to Text (OCR)</a>
+<a href="cgpa-calculator.html">CGPA Calculator</a>
+<a href="urdu-keyboard.html">Urdu Keyboard</a>
+<a href="whatsapp-link-generator.html">WhatsApp Link Generator</a></div>
+<div><h4>Company</h4>
+<a href="about.html">About Us</a>
+<a href="blog.html">Blog &amp; Guides</a>
+<a href="contact.html">Contact</a>
+<a href="privacy-policy.html">Privacy Policy</a>
+<a href="terms.html">Terms of Use</a></div>
+</div>
+<div class="copy"><span>© 2026 ToolNest. All rights reserved.</span><span>Made by Zuni</span></div>
+</footer>
+</body>
+</html>

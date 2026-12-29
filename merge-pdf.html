@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Merge PDF | ToolNest</title>
+<meta name="description" content="Merge PDF files online free: combine multiple PDFs into one document, reorder or remove files before merging. Private — files are merged in your browser, never uploaded.">
+<link rel="canonical" href="https://zunidimple22-dot.github.io/toolnest/merge-pdf.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ToolNest">
+<meta property="og:title" content="Merge PDF | ToolNest">
+<meta property="og:description" content="Merge PDF files online free: combine multiple PDFs into one document, reorder or remove files before merging. Private — files are merged in your browser, never uploaded.">
+<meta property="og:url" content="https://zunidimple22-dot.github.io/toolnest/merge-pdf.html">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Merge PDF", "url": "https://zunidimple22-dot.github.io/toolnest/merge-pdf.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (web browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Merge PDF files online free: combine multiple PDFs into one document, reorder or remove files before merging. Private \u2014 files are merged in your browser, never uploaded."}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is there a limit on file size or number of PDFs?", "acceptedAnswer": {"@type": "Answer", "text": "No artificial limits. The only constraint is your device's memory \u2014 most phones merge dozens of normal documents easily. Extremely large files (hundreds of MB) work better on a computer."}}, {"@type": "Question", "name": "Will the merged PDF lose quality?", "acceptedAnswer": {"@type": "Answer", "text": "No. Pages are copied exactly as they are, including selectable text, links and image quality. Nothing is re-scanned or compressed."}}, {"@type": "Question", "name": "Can it merge password-protected PDFs?", "acceptedAnswer": {"@type": "Answer", "text": "If a PDF needs a password to open, remove the password first (open it, then save/print it as a new PDF), then merge. PDFs with only printing restrictions usually merge fine."}}]}]</script>
+<script src="https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+</head>
+<body>
+<header class="site"><div class="nav">
+<a class="logo" href="index.html">Tool<span>Nest</span></a>
+<nav>
+<a href="index.html">Home</a>
+<a href="index.html#photo-studio">Photo Studio</a>
+<a href="index.html#documents-business">Documents &amp; Business</a>
+<a href="index.html#student-tools">Student Tools</a>
+<a href="blog.html">Blog</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav></div></header>
+<main class="wrap">
+<section class="panel">
+<span class="badge">Documents &amp; Business</span>
+<h1>Merge PDF</h1>
+<p style="color:var(--muted)">Combine several PDF files into one — reorder pages, then download a single document.</p>
+<div class="drop-wrap">
+<label class="drop" id="drop" for="fileInput"><span class="big">📁</span><strong>Click to choose PDF files (several at once)</strong>
+<span class="drop-sub">or drag &amp; drop here — your file stays on your device</span>
+<span class="choose-btn">📄 Choose PDF files</span></label>
+<input type="file" class="file-input" id="fileInput" accept="application/pdf,.pdf" multiple>
+<div class="upload-error" id="uploadError" role="alert"></div>
+
+</div>
+<div id="controls" style="display:none">
+<div class="file-list" id="fileList"></div>
+<p class="small" style="margin-top:10px">Files are merged in the order shown. Use ↑ ↓ to reorder, ✕ to remove. You can add more PDFs any time.</p>
+<div class="btn-row">
+<button class="btn" id="mergeBtn">Merge &amp; download PDF</button>
+<button class="btn secondary" id="clearBtn">Clear all</button>
+</div>
+<p class="small" id="status"></p>
+</div>
+<div class="privacy-note"><span>🔒</span><span><strong>Private by design:</strong> this tool runs 100% in your browser. Your files are never uploaded to any server and never leave your device.</span></div>
+</section>
+<div class="ad-slot">Advertisement</div>
+<section class="panel">
+<h2>About this tool</h2>
+<p>Portals and offices love a single PDF: one file for the application form plus CNIC plus transcript, one file for all chapters of an assignment, one file for a month of receipts. But the pieces usually arrive as separate PDFs — scanned one by one, downloaded from different places, or saved chapter by chapter. This merge tool combines them into a single document in the exact order you choose, without Adobe Acrobat and without uploading your documents to a stranger&#x27;s server.</p>
+<p>Add as many PDFs as you need, reorder them with the arrow buttons, remove any mistakes, and download one merged file with every page preserved at original quality — text stays selectable and images stay sharp, because pages are copied, not re-photographed. The merging runs entirely in your browser using the pdf-lib engine, so sensitive documents like ID copies, bank statements and certificates never leave your device. That privacy is the real difference from typical “free PDF merger” sites, which upload your files to their servers.</p>
+<h2>How to use</h2>
+<ol><li>Click the upload box and select two or more PDF files (you can add more later).</li>
+<li>Check the order — use ↑ and ↓ to rearrange, ✕ to remove a file.</li>
+<li>Click “Merge &amp; download PDF” and save your single combined document.</li></ol>
+<h2>Features</h2>
+<ul><li>Merge unlimited PDF files into one document</li>
+<li>Reorder or remove files before merging</li>
+<li>Original page quality preserved — text stays selectable</li>
+<li>Handles large documents smoothly in the browser</li>
+<li>100% private — documents are never uploaded anywhere</li></ul>
+</section>
+<section class="panel faq">
+<h2>Frequently asked questions</h2>
+<details><summary>Is there a limit on file size or number of PDFs?</summary><p>No artificial limits. The only constraint is your device&#x27;s memory — most phones merge dozens of normal documents easily. Extremely large files (hundreds of MB) work better on a computer.</p></details>
+<details><summary>Will the merged PDF lose quality?</summary><p>No. Pages are copied exactly as they are, including selectable text, links and image quality. Nothing is re-scanned or compressed.</p></details>
+<details><summary>Can it merge password-protected PDFs?</summary><p>If a PDF needs a password to open, remove the password first (open it, then save/print it as a new PDF), then merge. PDFs with only printing restrictions usually merge fine.</p></details>
+</section>
+<div class="ad-slot">Advertisement</div>
+</main>
+<script>
+function fmtBytes(b){if(!b&&b!==0)return'—';if(b<1024)return b+' B';if(b<1048576)return(b/1024).toFixed(1)+' KB';return(b/1048576).toFixed(2)+' MB';}
+function downloadBlob(blob,name){var url=URL.createObjectURL(blob);var a=document.createElement('a');a.href=url;a.download=name;a.rel='noopener';document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(url);a.remove();},60000);}
+function showUploadError(msg){var boxes=document.querySelectorAll('.upload-error'),target=null;
+for(var i=0;i<boxes.length;i++){var v=boxes[i].closest?boxes[i].closest('.view'):null;
+if(!v||v.style.display!=='none'){target=boxes[i];break;}}
+if(!target&&boxes.length)target=boxes[0];
+if(target){target.textContent=msg;target.classList.add('show');}
+else alert(msg);}
+function clearUploadError(){var boxes=document.querySelectorAll('.upload-error');
+for(var i=0;i<boxes.length;i++){boxes[i].classList.remove('show');boxes[i].textContent='';}}
+function loadImageFile(file,cb){var url=URL.createObjectURL(file);var img=new Image();
+img.onload=function(){clearUploadError();cb(img,url);};
+img.onerror=function(){URL.revokeObjectURL(url);
+showUploadError('⚠ This photo could not be opened. It may be an iPhone HEIC photo or a damaged file. Please try a JPG or PNG photo instead — on iPhone you can set Settings → Camera → Formats → Most Compatible so new photos save as JPG.');};
+img.src=url;}
+function makeSamplePhoto(n,cb){var hues=[['#7ec8e3','#fdf3d8','#3a7d44'],['#f6c177','#fde8e9','#7d3a5c'],['#a8d8b9','#eef7ee','#2f5d50']];
+var c=document.createElement('canvas');c.width=900;c.height=675;var x=c.getContext('2d');var p=hues[n%hues.length];
+var g=x.createLinearGradient(0,0,0,675);g.addColorStop(0,p[0]);g.addColorStop(.62,p[1]);g.addColorStop(.63,p[2]);g.addColorStop(1,p[2]);
+x.fillStyle=g;x.fillRect(0,0,900,675);
+x.fillStyle='#ffd93d';x.beginPath();x.arc(730,130,62,0,7);x.fill();
+x.fillStyle='rgba(255,255,255,.92)';[[180,110,58],[245,95,72],[315,112,50],[520,80,44],[575,70,54]].forEach(function(cl){x.beginPath();x.arc(cl[0],cl[1],cl[2],0,7);x.fill();});
+x.fillStyle='#5b8c5a';x.beginPath();x.moveTo(0,470);x.lineTo(260,300);x.lineTo(520,470);x.closePath();x.fill();
+x.fillStyle='#47704a';x.beginPath();x.moveTo(360,470);x.lineTo(640,320);x.lineTo(900,470);x.closePath();x.fill();
+x.fillStyle='#8a5a3b';x.fillRect(120,470,26,90);x.fillStyle='#2e6b34';x.beginPath();x.arc(133,440,62,0,7);x.fill();
+x.fillStyle='#fff8ec';x.fillRect(560,455,190,130);x.fillStyle='#b5452f';
+x.beginPath();x.moveTo(540,458);x.lineTo(655,385);x.lineTo(770,458);x.closePath();x.fill();
+x.fillStyle='#5b3a29';x.fillRect(632,505,48,80);x.fillStyle='#ffe9a8';x.fillRect(585,485,36,36);x.fillRect(695,485,36,36);
+x.fillStyle='rgba(15,42,74,.88)';x.fillRect(0,600,900,75);
+x.fillStyle='#fff';x.font='bold 34px Arial,sans-serif';x.textAlign='center';
+x.fillText('ToolNest Sample Photo '+(n+1),450,648);
+c.toBlob(function(b){if(!b){cb(null);return;}
+var f;try{f=new File([b],'sample-photo-'+(n+1)+'.jpg',{type:'image/jpeg'});}
+catch(e){f=b;f.name='sample-photo-'+(n+1)+'.jpg';}
+cb(f);},'image/jpeg',0.92);}
+function setupDrop(dropId,inputId,onFile){var drop=document.getElementById(dropId),input=document.getElementById(inputId);if(!drop||!input)return;
+/* No JS input.click(): the drop zone is a <label for=inputId>, so tapping it
+   opens the gallery natively — reliable in mobile WebViews that block
+   programmatic clicks on hidden file inputs. */
+input.addEventListener('change',function(){
+var files=Array.prototype.slice.call(input.files);
+input.value='';
+if(files.length){clearUploadError();onFile(files);}});
+['dragover','dragenter'].forEach(function(e){drop.addEventListener(e,function(ev){ev.preventDefault();drop.classList.add('over');});});
+['dragleave','drop'].forEach(function(e){drop.addEventListener(e,function(ev){ev.preventDefault();drop.classList.remove('over');});});
+drop.addEventListener('drop',function(ev){var files=Array.prototype.slice.call(ev.dataTransfer.files);
+if(files.length){clearUploadError();onFile(files);}});
+var sampleBtn=document.getElementById(inputId.replace(/fileInput$/,'sampleBtn'));
+if(sampleBtn){sampleBtn.addEventListener('click',function(){
+var count=input.multiple?3:1,out=[],done=0;
+for(var i=0;i<count;i++)(function(n){makeSamplePhoto(n,function(f){
+if(f)out[n]=f;done++;
+if(done===count){var files=out.filter(Boolean);
+if(files.length){clearUploadError();onFile(files);}}});})(i);});}}
+function baseName(name){return name.replace(/\.[^.]+$/,'')||'image';}
+function copyText(text,btn){function done(){if(btn){var o=btn.textContent;btn.textContent='Copied ✓';setTimeout(function(){btn.textContent=o;},1600);}}
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(done).catch(function(){fallback();});}else fallback();
+function fallback(){var t=document.createElement('textarea');t.value=text;document.body.appendChild(t);t.select();try{document.execCommand('copy');}catch(e){}t.remove();done();}}
+
+function rr(ctx,x,y,w,h,r){r=Math.min(r,w/2,h/2);ctx.beginPath();ctx.moveTo(x+r,y);
+ctx.arcTo(x+w,y,x+w,y+h,r);ctx.arcTo(x+w,y+h,x,y+h,r);ctx.arcTo(x,y+h,x,y,r);ctx.arcTo(x,y,x+w,y,r);ctx.closePath();}
+function drawCover(ctx,img,x,y,w,h){var s=Math.max(w/img.naturalWidth,h/img.naturalHeight);
+var dw=img.naturalWidth*s,dh=img.naturalHeight*s;ctx.drawImage(img,x+(w-dw)/2,y+(h-dh)/2,dw,dh);}
+function canvasDownload(canvas,name,type,q){canvas.toBlob(function(b){if(b)downloadBlob(b,name);},type||'image/png',q);}
+</script>
+<script>
+var files=[];
+setupDrop('drop','fileInput',function(fl){
+Array.prototype.forEach.call(fl,function(f){
+if(f.type==='application/pdf'||/\.pdf$/i.test(f.name))files.push(f);});
+render();});
+function render(){var wrap=document.getElementById('fileList');wrap.innerHTML='';
+files.forEach(function(f,i){var d=document.createElement('div');d.className='file-item';
+var nm=document.createElement('span');nm.className='nm';
+nm.textContent=(i+1)+'. '+f.name+' ('+fmtBytes(f.size)+')';d.appendChild(nm);
+[['↑',function(){if(i>0){var t=files[i-1];files[i-1]=files[i];files[i]=t;render();}}],
+ ['↓',function(){if(i<files.length-1){var t=files[i+1];files[i+1]=files[i];files[i]=t;render();}}],
+ ['✕',function(){files.splice(i,1);render();}]].forEach(function(pair){
+var b=document.createElement('button');b.textContent=pair[0];
+b.addEventListener('click',pair[1]);d.appendChild(b);});
+wrap.appendChild(d);});
+document.getElementById('controls').style.display=files.length?'block':'none';}
+document.getElementById('clearBtn').addEventListener('click',function(){files=[];render();});
+document.getElementById('mergeBtn').addEventListener('click',function(){
+if(files.length<2){alert('Please add at least two PDF files to merge.');return;}
+if(typeof PDFLib==='undefined'){
+alert('The PDF library could not load. Please check your internet connection and refresh.');
+return;}
+var btn=this,status=document.getElementById('status');
+btn.disabled=true;btn.textContent='Merging…';status.textContent='';
+PDFLib.PDFDocument.create().then(function(out){
+var chain=Promise.resolve(),totalPages=0;
+files.forEach(function(f){chain=chain.then(function(){
+return f.arrayBuffer().then(function(buf){
+return PDFLib.PDFDocument.load(buf,{ignoreEncryption:true});
+}).then(function(src){
+return out.copyPages(src,src.getPageIndices());
+}).then(function(pages){pages.forEach(function(p){out.addPage(p);totalPages++;});});});});
+return chain.then(function(){return out.save();}).then(function(bytes){
+downloadBlob(new Blob([bytes],{type:'application/pdf'}),'merged-document.pdf');
+status.textContent='Done ✓ '+files.length+' files merged into one PDF with '+totalPages+' pages.';
+btn.disabled=false;btn.textContent='Merge & download PDF';});
+}).catch(function(){status.textContent='One of the files could not be read. It may be password-protected or damaged.';
+btn.disabled=false;btn.textContent='Merge & download PDF';});});
+</script>
+
+<footer class="site"><div class="foot">
+<div style="max-width:300px"><h4>ToolNest</h4><p style="font-size:.94rem">Free, fast online tools that run entirely in your browser. No sign-up, no uploads, no waiting.</p></div>
+<div><h4>Popular Tools</h4>
+<a href="passport-photo-maker.html">Passport Photo Maker</a>
+<a href="image-to-text-ocr.html">Image to Text (OCR)</a>
+<a href="cgpa-calculator.html">CGPA Calculator</a>
+<a href="urdu-keyboard.html">Urdu Keyboard</a>
+<a href="whatsapp-link-generator.html">WhatsApp Link Generator</a></div>
+<div><h4>Company</h4>
+<a href="about.html">About Us</a>
+<a href="blog.html">Blog &amp; Guides</a>
+<a href="contact.html">Contact</a>
+<a href="privacy-policy.html">Privacy Policy</a>
+<a href="terms.html">Terms of Use</a></div>
+</div>
+<div class="copy"><span>© 2026 ToolNest. All rights reserved.</span><span>Made by Zuni</span></div>
+</footer>
+</body>
+</html>

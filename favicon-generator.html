@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Favicon Generator | ToolNest</title>
+<meta name="description" content="Free favicon generator: turn a logo or 1–2 letters into favicon PNGs (16, 32, 48, 180, 192, 512) with ready-to-paste HTML tags. Private, in your browser.">
+<link rel="canonical" href="https://zunidimple22-dot.github.io/toolnest/favicon-generator.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ToolNest">
+<meta property="og:title" content="Favicon Generator | ToolNest">
+<meta property="og:description" content="Free favicon generator: turn a logo or 1–2 letters into favicon PNGs (16, 32, 48, 180, 192, 512) with ready-to-paste HTML tags. Private, in your browser.">
+<meta property="og:url" content="https://zunidimple22-dot.github.io/toolnest/favicon-generator.html">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Favicon Generator", "url": "https://zunidimple22-dot.github.io/toolnest/favicon-generator.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (web browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Free favicon generator: turn a logo or 1\u20132 letters into favicon PNGs (16, 32, 48, 180, 192, 512) with ready-to-paste HTML tags. Private, in your browser."}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which favicon sizes do I actually need?", "acceptedAnswer": {"@type": "Answer", "text": "For a normal website, 32\u00d732 (browser tab) and 180\u00d7180 (Apple home screen) cover almost everyone. Add 192\u00d7192 if you want Android home-screen icons, and 512\u00d7512 if your site can be installed like an app."}}, {"@type": "Question", "name": "Why does my favicon not update after I upload it?", "acceptedAnswer": {"@type": "Answer", "text": "Browsers cache favicons aggressively. Hard-refresh the page (Ctrl+F5), or temporarily rename the file. New visitors will see the correct icon immediately."}}, {"@type": "Question", "name": "What makes a good favicon design?", "acceptedAnswer": {"@type": "Answer", "text": "Simple and bold. At 16 pixels, detailed logos turn into mush \u2014 one letter or a simple shape with strong colour contrast stays recognisable. That is exactly what the letter mode produces."}}]}]</script>
+</head>
+<body>
+<header class="site"><div class="nav">
+<a class="logo" href="index.html">Tool<span>Nest</span></a>
+<nav>
+<a href="index.html">Home</a>
+<a href="index.html#photo-studio">Photo Studio</a>
+<a href="index.html#documents-business">Documents &amp; Business</a>
+<a href="index.html#student-tools">Student Tools</a>
+<a href="blog.html">Blog</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav></div></header>
+<main class="wrap">
+<section class="panel">
+<span class="badge">Photo Studio</span>
+<h1>Favicon Generator</h1>
+<p style="color:var(--muted)">Create website favicons in every size — from your logo or just your initials.</p>
+
+<div class="chiprow">
+<button class="chip on" id="modeLetter">From letters</button>
+<button class="chip" id="modeImage">From image / logo</button>
+</div>
+<div id="letterMode">
+<div class="row">
+<div><label class="f" for="letters">Letters (1–2)</label>
+<input type="text" id="letters" maxlength="2" value="T"></div>
+<div><label class="f" for="bgColor">Background</label>
+<input type="color" id="bgColor" value="#0f2a4a"></div>
+<div><label class="f" for="fgColor">Letter colour</label>
+<input type="color" id="fgColor" value="#3ec6d3"></div>
+</div>
+</div>
+<div id="imageMode" style="display:none">
+<div class="drop-wrap">
+<label class="drop" id="drop" for="fileInput"><span class="big">📁</span><strong>Click to choose your logo</strong>
+<span class="drop-sub">or drag &amp; drop here — your file stays on your device</span>
+<span class="choose-btn">📷 Choose photo</span></label>
+<input type="file" class="file-input" id="fileInput" accept="image/*,.jpg,.jpeg,.png,.webp,.gif,.bmp,.heic,.heif">
+<div class="upload-error" id="uploadError" role="alert"></div>
+<p class="sample-row"><button type="button" class="sample-btn" id="sampleBtn">No photo handy? Try a sample photo</button></p>
+</div>
+</div>
+<div style="margin-top:18px;display:flex;gap:18px;align-items:center;flex-wrap:wrap">
+<canvas id="favPreview" width="128" height="128" style="border:1px solid var(--border);border-radius:18px"></canvas>
+<div><strong>Preview</strong><p class="small">This is how your favicon will look in a browser tab and on a phone home screen.</p></div>
+</div>
+<label class="f">Download sizes</label>
+<div class="chiprow" id="sizeRow"></div>
+<label class="f" for="tagsOut">HTML tags — paste inside your &lt;head&gt;</label>
+<textarea id="tagsOut" readonly style="min-height:110px;font-family:ui-monospace,Consolas,monospace;font-size:.85rem"></textarea>
+<div class="btn-row"><button class="btn" id="copyTags">Copy HTML tags</button></div>
+
+<div class="privacy-note"><span>🔒</span><span><strong>Private by design:</strong> this tool runs 100% in your browser. Your files are never uploaded to any server and never leave your device.</span></div>
+</section>
+<div class="ad-slot">Advertisement</div>
+<section class="panel">
+<h2>About this tool</h2>
+<p>A favicon is the tiny icon in the browser tab, in bookmarks, and on a phone&#x27;s home screen when someone saves your site. It sounds like a small detail, but a missing favicon makes a website look unfinished — browsers show a blank grey globe instead of your brand. This generator creates every size modern browsers and phones ask for: 16 and 32 pixels for tabs, 48 for shortcuts, 180 for Apple home screens, and 192/512 for Android and app-like installs.</p>
+<p>You do not even need a logo. Type one or two letters — your initials or your site&#x27;s first letter — pick a background and letter colour, and the tool designs a clean rounded-square icon for you. If you do have a logo, upload it and it will be fitted into the square automatically. The ready-made HTML tags below the downloads can be pasted straight into your page&#x27;s head section. Everything is generated in your browser, so your logo file is never uploaded anywhere.</p>
+<h2>How to use</h2>
+<ol><li>Choose “From letters” and type 1–2 letters with your colours, or “From image” and upload your logo.</li>
+<li>Check the preview — that is how the icon will appear in tabs and on home screens.</li>
+<li>Download the sizes you need (32×32 and 180×180 cover most cases; grab all for completeness).</li>
+<li>Paste the provided HTML tags into your website&#x27;s head section and upload the PNG files.</li></ol>
+<h2>Features</h2>
+<ul><li>All standard sizes: 16, 32, 48, 180, 192 and 512 pixel PNGs</li>
+<li>Letter mode designs a clean icon from your initials — no logo needed</li>
+<li>Logo mode fits any image into a perfect square automatically</li>
+<li>Ready-to-paste HTML link tags included, with copy button</li>
+<li>Private — generation happens entirely in your browser</li></ul>
+</section>
+<section class="panel faq">
+<h2>Frequently asked questions</h2>
+<details><summary>Which favicon sizes do I actually need?</summary><p>For a normal website, 32×32 (browser tab) and 180×180 (Apple home screen) cover almost everyone. Add 192×192 if you want Android home-screen icons, and 512×512 if your site can be installed like an app.</p></details>
+<details><summary>Why does my favicon not update after I upload it?</summary><p>Browsers cache favicons aggressively. Hard-refresh the page (Ctrl+F5), or temporarily rename the file. New visitors will see the correct icon immediately.</p></details>
+<details><summary>What makes a good favicon design?</summary><p>Simple and bold. At 16 pixels, detailed logos turn into mush — one letter or a simple shape with strong colour contrast stays recognisable. That is exactly what the letter mode produces.</p></details>
+</section>
+<div class="ad-slot">Advertisement</div>
+</main>
+<script>
+function fmtBytes(b){if(!b&&b!==0)return'—';if(b<1024)return b+' B';if(b<1048576)return(b/1024).toFixed(1)+' KB';return(b/1048576).toFixed(2)+' MB';}
+function downloadBlob(blob,name){var url=URL.createObjectURL(blob);var a=document.createElement('a');a.href=url;a.download=name;a.rel='noopener';document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(url);a.remove();},60000);}
+function showUploadError(msg){var boxes=document.querySelectorAll('.upload-error'),target=null;
+for(var i=0;i<boxes.length;i++){var v=boxes[i].closest?boxes[i].closest('.view'):null;
+if(!v||v.style.display!=='none'){target=boxes[i];break;}}
+if(!target&&boxes.length)target=boxes[0];
+if(target){target.textContent=msg;target.classList.add('show');}
+else alert(msg);}
+function clearUploadError(){var boxes=document.querySelectorAll('.upload-error');
+for(var i=0;i<boxes.length;i++){boxes[i].classList.remove('show');boxes[i].textContent='';}}
+function loadImageFile(file,cb){var url=URL.createObjectURL(file);var img=new Image();
+img.onload=function(){clearUploadError();cb(img,url);};
+img.onerror=function(){URL.revokeObjectURL(url);
+showUploadError('⚠ This photo could not be opened. It may be an iPhone HEIC photo or a damaged file. Please try a JPG or PNG photo instead — on iPhone you can set Settings → Camera → Formats → Most Compatible so new photos save as JPG.');};
+img.src=url;}
+function makeSamplePhoto(n,cb){var hues=[['#7ec8e3','#fdf3d8','#3a7d44'],['#f6c177','#fde8e9','#7d3a5c'],['#a8d8b9','#eef7ee','#2f5d50']];
+var c=document.createElement('canvas');c.width=900;c.height=675;var x=c.getContext('2d');var p=hues[n%hues.length];
+var g=x.createLinearGradient(0,0,0,675);g.addColorStop(0,p[0]);g.addColorStop(.62,p[1]);g.addColorStop(.63,p[2]);g.addColorStop(1,p[2]);
+x.fillStyle=g;x.fillRect(0,0,900,675);
+x.fillStyle='#ffd93d';x.beginPath();x.arc(730,130,62,0,7);x.fill();
+x.fillStyle='rgba(255,255,255,.92)';[[180,110,58],[245,95,72],[315,112,50],[520,80,44],[575,70,54]].forEach(function(cl){x.beginPath();x.arc(cl[0],cl[1],cl[2],0,7);x.fill();});
+x.fillStyle='#5b8c5a';x.beginPath();x.moveTo(0,470);x.lineTo(260,300);x.lineTo(520,470);x.closePath();x.fill();
+x.fillStyle='#47704a';x.beginPath();x.moveTo(360,470);x.lineTo(640,320);x.lineTo(900,470);x.closePath();x.fill();
+x.fillStyle='#8a5a3b';x.fillRect(120,470,26,90);x.fillStyle='#2e6b34';x.beginPath();x.arc(133,440,62,0,7);x.fill();
+x.fillStyle='#fff8ec';x.fillRect(560,455,190,130);x.fillStyle='#b5452f';
+x.beginPath();x.moveTo(540,458);x.lineTo(655,385);x.lineTo(770,458);x.closePath();x.fill();
+x.fillStyle='#5b3a29';x.fillRect(632,505,48,80);x.fillStyle='#ffe9a8';x.fillRect(585,485,36,36);x.fillRect(695,485,36,36);
+x.fillStyle='rgba(15,42,74,.88)';x.fillRect(0,600,900,75);
+x.fillStyle='#fff';x.font='bold 34px Arial,sans-serif';x.textAlign='center';
+x.fillText('ToolNest Sample Photo '+(n+1),450,648);
+c.toBlob(function(b){if(!b){cb(null);return;}
+var f;try{f=new File([b],'sample-photo-'+(n+1)+'.jpg',{type:'image/jpeg'});}
+catch(e){f=b;f.name='sample-photo-'+(n+1)+'.jpg';}
+cb(f);},'image/jpeg',0.92);}
+function setupDrop(dropId,inputId,onFile){var drop=document.getElementById(dropId),input=document.getElementById(inputId);if(!drop||!input)return;
+/* No JS input.click(): the drop zone is a <label for=inputId>, so tapping it
+   opens the gallery natively — reliable in mobile WebViews that block
+   programmatic clicks on hidden file inputs. */
+input.addEventListener('change',function(){
+var files=Array.prototype.slice.call(input.files);
+input.value='';
+if(files.length){clearUploadError();onFile(files);}});
+['dragover','dragenter'].forEach(function(e){drop.addEventListener(e,function(ev){ev.preventDefault();drop.classList.add('over');});});
+['dragleave','drop'].forEach(function(e){drop.addEventListener(e,function(ev){ev.preventDefault();drop.classList.remove('over');});});
+drop.addEventListener('drop',function(ev){var files=Array.prototype.slice.call(ev.dataTransfer.files);
+if(files.length){clearUploadError();onFile(files);}});
+var sampleBtn=document.getElementById(inputId.replace(/fileInput$/,'sampleBtn'));
+if(sampleBtn){sampleBtn.addEventListener('click',function(){
+var count=input.multiple?3:1,out=[],done=0;
+for(var i=0;i<count;i++)(function(n){makeSamplePhoto(n,function(f){
+if(f)out[n]=f;done++;
+if(done===count){var files=out.filter(Boolean);
+if(files.length){clearUploadError();onFile(files);}}});})(i);});}}
+function baseName(name){return name.replace(/\.[^.]+$/,'')||'image';}
+function copyText(text,btn){function done(){if(btn){var o=btn.textContent;btn.textContent='Copied ✓';setTimeout(function(){btn.textContent=o;},1600);}}
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(done).catch(function(){fallback();});}else fallback();
+function fallback(){var t=document.createElement('textarea');t.value=text;document.body.appendChild(t);t.select();try{document.execCommand('copy');}catch(e){}t.remove();done();}}
+
+function rr(ctx,x,y,w,h,r){r=Math.min(r,w/2,h/2);ctx.beginPath();ctx.moveTo(x+r,y);
+ctx.arcTo(x+w,y,x+w,y+h,r);ctx.arcTo(x+w,y+h,x,y+h,r);ctx.arcTo(x,y+h,x,y,r);ctx.arcTo(x,y,x+w,y,r);ctx.closePath();}
+function drawCover(ctx,img,x,y,w,h){var s=Math.max(w/img.naturalWidth,h/img.naturalHeight);
+var dw=img.naturalWidth*s,dh=img.naturalHeight*s;ctx.drawImage(img,x+(w-dw)/2,y+(h-dh)/2,dw,dh);}
+function canvasDownload(canvas,name,type,q){canvas.toBlob(function(b){if(b)downloadBlob(b,name);},type||'image/png',q);}
+</script>
+<script>
+var SIZES=[16,32,48,180,192,512],mode='letters',logoImg=null;
+var master=document.createElement('canvas');master.width=512;master.height=512;
+var sizeRow=document.getElementById('sizeRow');
+SIZES.forEach(function(s){var b=document.createElement('button');b.className='chip';
+b.textContent=s+' × '+s+' PNG';
+b.addEventListener('click',function(){
+var c=document.createElement('canvas');c.width=s;c.height=s;
+c.getContext('2d').drawImage(master,0,0,s,s);
+canvasDownload(c,'favicon-'+s+'x'+s+'.png');});
+sizeRow.appendChild(b);});
+document.getElementById('tagsOut').value=
+'<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">\n'+
+'<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">\n'+
+'<link rel="apple-touch-icon" sizes="180x180" href="favicon-180x180.png">\n'+
+'<link rel="icon" type="image/png" sizes="192x192" href="favicon-192x192.png">';
+document.getElementById('copyTags').addEventListener('click',function(){
+copyText(document.getElementById('tagsOut').value,this);});
+function setMode(m){mode=m;
+document.getElementById('letterMode').style.display=m==='letters'?'block':'none';
+document.getElementById('imageMode').style.display=m==='image'?'block':'none';
+document.getElementById('modeLetter').classList.toggle('on',m==='letters');
+document.getElementById('modeImage').classList.toggle('on',m==='image');
+render();}
+document.getElementById('modeLetter').addEventListener('click',function(){setMode('letters');});
+document.getElementById('modeImage').addEventListener('click',function(){setMode('image');});
+['letters','bgColor','fgColor'].forEach(function(id){
+document.getElementById(id).addEventListener('input',render);});
+setupDrop('drop','fileInput',function(files){loadImageFile(files[0],function(img){
+logoImg=img;render();});});
+function render(){var ctx=master.getContext('2d');ctx.clearRect(0,0,512,512);
+if(mode==='image'&&logoImg){drawCover(ctx,logoImg,0,0,512,512);}
+else{var bg=document.getElementById('bgColor').value,
+fg=document.getElementById('fgColor').value,
+txt=(document.getElementById('letters').value||'T').toUpperCase();
+ctx.fillStyle=bg;rr(ctx,0,0,512,512,96);ctx.fill();
+ctx.fillStyle=fg;ctx.textAlign='center';ctx.textBaseline='middle';
+ctx.font='800 '+(txt.length>1?250:330)+'px Inter, Arial, sans-serif';
+ctx.fillText(txt,256,272);}
+var pv=document.getElementById('favPreview');
+pv.getContext('2d').clearRect(0,0,128,128);
+pv.getContext('2d').drawImage(master,0,0,128,128);}
+render();
+</script>
+
+<footer class="site"><div class="foot">
+<div style="max-width:300px"><h4>ToolNest</h4><p style="font-size:.94rem">Free, fast online tools that run entirely in your browser. No sign-up, no uploads, no waiting.</p></div>
+<div><h4>Popular Tools</h4>
+<a href="passport-photo-maker.html">Passport Photo Maker</a>
+<a href="image-to-text-ocr.html">Image to Text (OCR)</a>
+<a href="cgpa-calculator.html">CGPA Calculator</a>
+<a href="urdu-keyboard.html">Urdu Keyboard</a>
+<a href="whatsapp-link-generator.html">WhatsApp Link Generator</a></div>
+<div><h4>Company</h4>
+<a href="about.html">About Us</a>
+<a href="blog.html">Blog &amp; Guides</a>
+<a href="contact.html">Contact</a>
+<a href="privacy-policy.html">Privacy Policy</a>
+<a href="terms.html">Terms of Use</a></div>
+</div>
+<div class="copy"><span>© 2026 ToolNest. All rights reserved.</span><span>Made by Zuni</span></div>
+</footer>
+</body>
+</html>

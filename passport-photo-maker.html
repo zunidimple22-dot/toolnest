@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Passport Photo Maker | ToolNest</title>
+<meta name="description" content="Free passport photo maker: crop your photo to 35×45mm, 2×2 inch and other official sizes, download at 300 DPI or print a sheet of 4, 6 or 8 copies. Private, in your browser.">
+<link rel="canonical" href="https://zunidimple22-dot.github.io/toolnest/passport-photo-maker.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ToolNest">
+<meta property="og:title" content="Passport Photo Maker | ToolNest">
+<meta property="og:description" content="Free passport photo maker: crop your photo to 35×45mm, 2×2 inch and other official sizes, download at 300 DPI or print a sheet of 4, 6 or 8 copies. Private, in your browser.">
+<meta property="og:url" content="https://zunidimple22-dot.github.io/toolnest/passport-photo-maker.html">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Passport Photo Maker", "url": "https://zunidimple22-dot.github.io/toolnest/passport-photo-maker.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (web browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Free passport photo maker: crop your photo to 35\u00d745mm, 2\u00d72 inch and other official sizes, download at 300 DPI or print a sheet of 4, 6 or 8 copies. Private, in your browser."}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which size do I need in Pakistan?", "acceptedAnswer": {"@type": "Answer", "text": "Most Pakistani institutions, NADRA-related forms and universities use 35\u00d745 mm (often called passport size). Some forms ask for 1.5\u00d71.5 inch instead \u2014 always check the form, then pick the matching preset here."}}, {"@type": "Question", "name": "Can this tool change my photo background to blue or white?", "acceptedAnswer": {"@type": "Answer", "text": "No \u2014 and be careful of tools that promise perfect AI background removal for official documents. This tool fills the frame edges with your chosen colour, but the background behind you stays as photographed. For official use, take the photo against a plain white or light-blue wall in good light."}}, {"@type": "Question", "name": "How do I print the sheet at the right size?", "acceptedAnswer": {"@type": "Answer", "text": "Download the 4\u00d76 inch sheet and print it as a standard 4\u00d76 photo (at a print shop or on photo paper at home) with \u201cactual size\u201d / 100% scaling \u2014 do not use \u201cfit to page\u201d, which can shrink the photos slightly."}}]}]</script>
+</head>
+<body>
+<header class="site"><div class="nav">
+<a class="logo" href="index.html">Tool<span>Nest</span></a>
+<nav>
+<a href="index.html">Home</a>
+<a href="index.html#photo-studio">Photo Studio</a>
+<a href="index.html#documents-business">Documents &amp; Business</a>
+<a href="index.html#student-tools">Student Tools</a>
+<a href="blog.html">Blog</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav></div></header>
+<main class="wrap">
+<section class="panel">
+<span class="badge">Photo Studio</span>
+<h1>Passport Photo Maker</h1>
+<p style="color:var(--muted)">Make passport-size photos at home — crop to the official size and print a full sheet.</p>
+<div class="drop-wrap">
+<label class="drop" id="drop" for="fileInput"><span class="big">📁</span><strong>Click to choose your photo</strong>
+<span class="drop-sub">or drag &amp; drop here — your file stays on your device</span>
+<span class="choose-btn">📷 Choose photo</span></label>
+<input type="file" class="file-input" id="fileInput" accept="image/*,.jpg,.jpeg,.png,.webp,.gif,.bmp,.heic,.heif">
+<div class="upload-error" id="uploadError" role="alert"></div>
+<p class="sample-row"><button type="button" class="sample-btn" id="sampleBtn">No photo handy? Try a sample photo</button></p>
+</div>
+<div id="controls" style="display:none">
+<div class="row">
+<div><label class="f" for="sizePreset">Photo size</label>
+<select id="sizePreset">
+<option value="413x531" selected>35 × 45 mm — Pakistan / UK / EU</option>
+<option value="600x600">2 × 2 inch — USA</option>
+<option value="450x450">1.5 × 1.5 inch — small / form size</option>
+<option value="295x413">25 × 35 mm — mini ID size</option>
+</select></div>
+<div><label class="f" for="bgColor">Background fill (edges)</label>
+<select id="bgColor">
+<option value="#ffffff" selected>White</option>
+<option value="#dceef7">Light blue</option>
+<option value="#f2f2f2">Light grey</option>
+</select></div>
+<div><label class="f" for="copies">Copies on print sheet</label>
+<select id="copies"><option>4</option><option selected>6</option><option>8</option></select></div>
+</div>
+<div class="stage" id="stage"><img id="stageImg" alt="Your photo">
+<div class="crop-box" id="cropBox"><div class="crop-handle" id="cropHandle"></div></div></div>
+<p class="small" style="margin-top:10px">Drag the box over your face and use the corner handle to resize. Keep your head centred with a little space above it, as official photos require.</p>
+<div class="btn-row">
+<button class="btn" id="dlSingle">Download single photo (300 DPI)</button>
+<button class="btn secondary" id="dlSheet">Download printable sheet (4×6 inch)</button>
+</div>
+</div>
+<div class="privacy-note"><span>🔒</span><span><strong>Private by design:</strong> this tool runs 100% in your browser. Your files are never uploaded to any server and never leave your device.</span></div>
+</section>
+<div class="ad-slot">Advertisement</div>
+<section class="panel">
+<h2>About this tool</h2>
+<p>Every admission form, CNIC application, job application and visa file asks for passport-size photographs — and every time, it means a trip to a photo studio, waiting, and paying for a sheet of prints you mostly throw away. This free passport photo maker lets you do it at home in one minute. Upload any clear photo of yourself, drag the crop box over your face, and download a photo at the exact official size: 35×45 mm for Pakistan, the UK and Europe, 2×2 inch for the USA, plus smaller sizes used on many forms.</p>
+<p>The single photo downloads at 300 DPI, the print quality studios use, which also makes it suitable for online forms that ask for a specific pixel size. If you need physical copies, download the printable 4×6 inch sheet with 4, 6 or 8 copies and print it at home or at any print shop for a fraction of studio prices. One honest note: the background colour option fills the edges of the frame — it does not remove or replace the background behind you, so start with a photo taken against a plain, light wall for official use. Everything happens in your browser, so your face photo is never uploaded anywhere.</p>
+<h2>How to use</h2>
+<ol><li>Take or choose a clear photo against a plain light background, face looking straight at the camera.</li>
+<li>Select your photo size (35×45 mm for Pakistan/UK/EU, 2×2 inch for USA).</li>
+<li>Drag the crop box so your head is centred with a little space above it; resize with the corner handle.</li>
+<li>Download the single 300 DPI photo for online forms, or the 4×6 sheet to print 4, 6 or 8 copies.</li></ol>
+<h2>Features</h2>
+<ul><li>Official sizes: 35×45 mm, 2×2 inch, 1.5×1.5 inch and 25×35 mm</li>
+<li>Aspect-locked crop box so the photo is never distorted</li>
+<li>300 DPI output, ready for online forms and printing</li>
+<li>Printable 4×6 inch sheet with 4, 6 or 8 copies and cut guides</li>
+<li>Private — your face photo never leaves your device</li></ul>
+</section>
+<section class="panel faq">
+<h2>Frequently asked questions</h2>
+<details><summary>Which size do I need in Pakistan?</summary><p>Most Pakistani institutions, NADRA-related forms and universities use 35×45 mm (often called passport size). Some forms ask for 1.5×1.5 inch instead — always check the form, then pick the matching preset here.</p></details>
+<details><summary>Can this tool change my photo background to blue or white?</summary><p>No — and be careful of tools that promise perfect AI background removal for official documents. This tool fills the frame edges with your chosen colour, but the background behind you stays as photographed. For official use, take the photo against a plain white or light-blue wall in good light.</p></details>
+<details><summary>How do I print the sheet at the right size?</summary><p>Download the 4×6 inch sheet and print it as a standard 4×6 photo (at a print shop or on photo paper at home) with “actual size” / 100% scaling — do not use “fit to page”, which can shrink the photos slightly.</p></details>
+</section>
+<div class="ad-slot">Advertisement</div>
+</main>
+<script>
+function fmtBytes(b){if(!b&&b!==0)return'—';if(b<1024)return b+' B';if(b<1048576)return(b/1024).toFixed(1)+' KB';return(b/1048576).toFixed(2)+' MB';}
+function downloadBlob(blob,name){var url=URL.createObjectURL(blob);var a=document.createElement('a');a.href=url;a.download=name;a.rel='noopener';document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(url);a.remove();},60000);}
+function showUploadError(msg){var boxes=document.querySelectorAll('.upload-error'),target=null;
+for(var i=0;i<boxes.length;i++){var v=boxes[i].closest?boxes[i].closest('.view'):null;
+if(!v||v.style.display!=='none'){target=boxes[i];break;}}
+if(!target&&boxes.length)target=boxes[0];
+if(target){target.textContent=msg;target.classList.add('show');}
+else alert(msg);}
+function clearUploadError(){var boxes=document.querySelectorAll('.upload-error');
+for(var i=0;i<boxes.length;i++){boxes[i].classList.remove('show');boxes[i].textContent='';}}
+function loadImageFile(file,cb){var url=URL.createObjectURL(file);var img=new Image();
+img.onload=function(){clearUploadError();cb(img,url);};
+img.onerror=function(){URL.revokeObjectURL(url);
+showUploadError('⚠ This photo could not be opened. It may be an iPhone HEIC photo or a damaged file. Please try a JPG or PNG photo instead — on iPhone you can set Settings → Camera → Formats → Most Compatible so new photos save as JPG.');};
+img.src=url;}
+function makeSamplePhoto(n,cb){var hues=[['#7ec8e3','#fdf3d8','#3a7d44'],['#f6c177','#fde8e9','#7d3a5c'],['#a8d8b9','#eef7ee','#2f5d50']];
+var c=document.createElement('canvas');c.width=900;c.height=675;var x=c.getContext('2d');var p=hues[n%hues.length];
+var g=x.createLinearGradient(0,0,0,675);g.addColorStop(0,p[0]);g.addColorStop(.62,p[1]);g.addColorStop(.63,p[2]);g.addColorStop(1,p[2]);
+x.fillStyle=g;x.fillRect(0,0,900,675);
+x.fillStyle='#ffd93d';x.beginPath();x.arc(730,130,62,0,7);x.fill();
+x.fillStyle='rgba(255,255,255,.92)';[[180,110,58],[245,95,72],[315,112,50],[520,80,44],[575,70,54]].forEach(function(cl){x.beginPath();x.arc(cl[0],cl[1],cl[2],0,7);x.fill();});
+x.fillStyle='#5b8c5a';x.beginPath();x.moveTo(0,470);x.lineTo(260,300);x.lineTo(520,470);x.closePath();x.fill();
+x.fillStyle='#47704a';x.beginPath();x.moveTo(360,470);x.lineTo(640,320);x.lineTo(900,470);x.closePath();x.fill();
+x.fillStyle='#8a5a3b';x.fillRect(120,470,26,90);x.fillStyle='#2e6b34';x.beginPath();x.arc(133,440,62,0,7);x.fill();
+x.fillStyle='#fff8ec';x.fillRect(560,455,190,130);x.fillStyle='#b5452f';
+x.beginPath();x.moveTo(540,458);x.lineTo(655,385);x.lineTo(770,458);x.closePath();x.fill();
+x.fillStyle='#5b3a29';x.fillRect(632,505,48,80);x.fillStyle='#ffe9a8';x.fillRect(585,485,36,36);x.fillRect(695,485,36,36);
+x.fillStyle='rgba(15,42,74,.88)';x.fillRect(0,600,900,75);
+x.fillStyle='#fff';x.font='bold 34px Arial,sans-serif';x.textAlign='center';
+x.fillText('ToolNest Sample Photo '+(n+1),450,648);
+c.toBlob(function(b){if(!b){cb(null);return;}
+var f;try{f=new File([b],'sample-photo-'+(n+1)+'.jpg',{type:'image/jpeg'});}
+catch(e){f=b;f.name='sample-photo-'+(n+1)+'.jpg';}
+cb(f);},'image/jpeg',0.92);}
+function setupDrop(dropId,inputId,onFile){var drop=document.getElementById(dropId),input=document.getElementById(inputId);if(!drop||!input)return;
+/* No JS input.click(): the drop zone is a <label for=inputId>, so tapping it
+   opens the gallery natively — reliable in mobile WebViews that block
+   programmatic clicks on hidden file inputs. */
+input.addEventListener('change',function(){
+var files=Array.prototype.slice.call(input.files);
+input.value='';
+if(files.length){clearUploadError();onFile(files);}});
+['dragover','dragenter'].forEach(function(e){drop.addEventListener(e,function(ev){ev.preventDefault();drop.classList.add('over');});});
+['dragleave','drop'].forEach(function(e){drop.addEventListener(e,function(ev){ev.preventDefault();drop.classList.remove('over');});});
+drop.addEventListener('drop',function(ev){var files=Array.prototype.slice.call(ev.dataTransfer.files);
+if(files.length){clearUploadError();onFile(files);}});
+var sampleBtn=document.getElementById(inputId.replace(/fileInput$/,'sampleBtn'));
+if(sampleBtn){sampleBtn.addEventListener('click',function(){
+var count=input.multiple?3:1,out=[],done=0;
+for(var i=0;i<count;i++)(function(n){makeSamplePhoto(n,function(f){
+if(f)out[n]=f;done++;
+if(done===count){var files=out.filter(Boolean);
+if(files.length){clearUploadError();onFile(files);}}});})(i);});}}
+function baseName(name){return name.replace(/\.[^.]+$/,'')||'image';}
+function copyText(text,btn){function done(){if(btn){var o=btn.textContent;btn.textContent='Copied ✓';setTimeout(function(){btn.textContent=o;},1600);}}
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(done).catch(function(){fallback();});}else fallback();
+function fallback(){var t=document.createElement('textarea');t.value=text;document.body.appendChild(t);t.select();try{document.execCommand('copy');}catch(e){}t.remove();done();}}
+
+function rr(ctx,x,y,w,h,r){r=Math.min(r,w/2,h/2);ctx.beginPath();ctx.moveTo(x+r,y);
+ctx.arcTo(x+w,y,x+w,y+h,r);ctx.arcTo(x+w,y+h,x,y+h,r);ctx.arcTo(x,y+h,x,y,r);ctx.arcTo(x,y,x+w,y,r);ctx.closePath();}
+function drawCover(ctx,img,x,y,w,h){var s=Math.max(w/img.naturalWidth,h/img.naturalHeight);
+var dw=img.naturalWidth*s,dh=img.naturalHeight*s;ctx.drawImage(img,x+(w-dw)/2,y+(h-dh)/2,dw,dh);}
+function canvasDownload(canvas,name,type,q){canvas.toBlob(function(b){if(b)downloadBlob(b,name);},type||'image/png',q);}
+</script>
+<script>
+var curImg=null,box={x:0,y:0,w:0,h:0};
+var stage=document.getElementById('stage'),stageImg=document.getElementById('stageImg'),
+cropBox=document.getElementById('cropBox'),preset=document.getElementById('sizePreset');
+function ratio(){var p=preset.value.split('x');return (+p[0])/(+p[1]);}
+function presetPx(){var p=preset.value.split('x');return{w:+p[0],h:+p[1]};}
+function drawBox(){cropBox.style.left=box.x+'px';cropBox.style.top=box.y+'px';
+cropBox.style.width=box.w+'px';cropBox.style.height=box.h+'px';}
+function initBox(){var W=stage.clientWidth,H=stageImg.clientHeight,r=ratio();
+var h=Math.min(H*0.92,W*0.8/r);box.h=h;box.w=h*r;box.x=(W-box.w)/2;box.y=(H-box.h)/2;drawBox();}
+setupDrop('drop','fileInput',function(files){loadImageFile(files[0],function(img,url){
+curImg=img;stageImg.src=url;document.getElementById('controls').style.display='block';
+stage.style.display='block';stageImg.onload=initBox;if(stageImg.complete)initBox();});});
+preset.addEventListener('change',initBox);
+var drag=null;
+function pos(e){var r=stage.getBoundingClientRect();return{x:e.clientX-r.left,y:e.clientY-r.top};}
+cropBox.addEventListener('pointerdown',function(e){e.preventDefault();
+var mode=(e.target.id==='cropHandle')?'resize':'move';var p=pos(e);
+drag={mode:mode,sx:p.x,sy:p.y,box:Object.assign({},box)};
+cropBox.setPointerCapture(e.pointerId);});
+cropBox.addEventListener('pointermove',function(e){if(!drag)return;var p=pos(e);
+var W=stage.clientWidth,H=stageImg.clientHeight,r=ratio();
+if(drag.mode==='move'){box.x=Math.min(Math.max(0,drag.box.x+p.x-drag.sx),W-box.w);
+box.y=Math.min(Math.max(0,drag.box.y+p.y-drag.sy),H-box.h);}
+else{var w=Math.max(50,drag.box.w+(p.x-drag.sx));w=Math.min(w,W-box.x,(H-box.y)*r);
+box.w=w;box.h=w/r;}
+drawBox();});
+['pointerup','pointercancel'].forEach(function(ev){cropBox.addEventListener(ev,function(){drag=null;});});
+function makePhotoCanvas(){var px=presetPx();var c=document.createElement('canvas');
+c.width=px.w;c.height=px.h;var ctx=c.getContext('2d');
+ctx.fillStyle=document.getElementById('bgColor').value;ctx.fillRect(0,0,c.width,c.height);
+var scale=curImg.naturalWidth/stage.clientWidth;
+ctx.drawImage(curImg,box.x*scale,box.y*scale,box.w*scale,box.h*scale,0,0,c.width,c.height);
+return c;}
+document.getElementById('dlSingle').addEventListener('click',function(){if(!curImg)return;
+canvasDownload(makePhotoCanvas(),'passport-photo.jpg','image/jpeg',0.95);});
+document.getElementById('dlSheet').addEventListener('click',function(){if(!curImg)return;
+var photo=makePhotoCanvas(),n=+document.getElementById('copies').value;
+var sheet=document.createElement('canvas');sheet.width=1200;sheet.height=1800;
+var ctx=sheet.getContext('2d');ctx.fillStyle='#ffffff';ctx.fillRect(0,0,1200,1800);
+var cols=2,rows=n/cols,margin=60,gap=36;
+var cellW=(1200-margin*2-gap*(cols-1))/cols,cellH=(1800-margin*2-gap*(rows-1))/rows;
+var s=Math.min(cellW/photo.width,cellH/photo.height);
+var w=photo.width*s,h=photo.height*s;
+for(var i=0;i<n;i++){var cx=margin+(i%cols)*(cellW+gap)+(cellW-w)/2;
+var cy=margin+Math.floor(i/cols)*(cellH+gap)+(cellH-h)/2;
+ctx.drawImage(photo,cx,cy,w,h);
+ctx.strokeStyle='#cccccc';ctx.lineWidth=2;ctx.strokeRect(cx,cy,w,h);}
+canvasDownload(sheet,'passport-photo-sheet-4x6.jpg','image/jpeg',0.95);});
+</script>
+
+<footer class="site"><div class="foot">
+<div style="max-width:300px"><h4>ToolNest</h4><p style="font-size:.94rem">Free, fast online tools that run entirely in your browser. No sign-up, no uploads, no waiting.</p></div>
+<div><h4>Popular Tools</h4>
+<a href="passport-photo-maker.html">Passport Photo Maker</a>
+<a href="image-to-text-ocr.html">Image to Text (OCR)</a>
+<a href="cgpa-calculator.html">CGPA Calculator</a>
+<a href="urdu-keyboard.html">Urdu Keyboard</a>
+<a href="whatsapp-link-generator.html">WhatsApp Link Generator</a></div>
+<div><h4>Company</h4>
+<a href="about.html">About Us</a>
+<a href="blog.html">Blog &amp; Guides</a>
+<a href="contact.html">Contact</a>
+<a href="privacy-policy.html">Privacy Policy</a>
+<a href="terms.html">Terms of Use</a></div>
+</div>
+<div class="copy"><span>© 2026 ToolNest. All rights reserved.</span><span>Made by Zuni</span></div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Photo Collage Maker | ToolNest</title>
+<meta name="description" content="Free photo collage maker: combine 2–6 photos in stylish layouts with gaps, rounded corners and background colours. Download PNG or JPG — private, no uploads, no watermark.">
+<link rel="canonical" href="https://zunidimple22-dot.github.io/toolnest/photo-collage-maker.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ToolNest">
+<meta property="og:title" content="Photo Collage Maker | ToolNest">
+<meta property="og:description" content="Free photo collage maker: combine 2–6 photos in stylish layouts with gaps, rounded corners and background colours. Download PNG or JPG — private, no uploads, no watermark.">
+<meta property="og:url" content="https://zunidimple22-dot.github.io/toolnest/photo-collage-maker.html">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Photo Collage Maker", "url": "https://zunidimple22-dot.github.io/toolnest/photo-collage-maker.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (web browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Free photo collage maker: combine 2\u20136 photos in stylish layouts with gaps, rounded corners and background colours. Download PNG or JPG \u2014 private, no uploads, no watermark."}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which layout is best for Instagram?", "acceptedAnswer": {"@type": "Answer", "text": "The 2\u00d72 grid (1400\u00d71400) is square, which suits Instagram posts perfectly. \u201c2 stacked\u201d (1200\u00d71500) matches Instagram's taller portrait format, and \u201c3 in a row\u201d works well for wide banners and Facebook posts."}}, {"@type": "Question", "name": "Will my photos be stretched?", "acceptedAnswer": {"@type": "Answer", "text": "No. Each photo is centre-cropped to fill its frame while keeping its natural proportions, the same way Instagram crops. Faces and objects keep their correct shape."}}, {"@type": "Question", "name": "Can I use the collage commercially, for my shop?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The collages you create are yours to use anywhere, including product posts for a business. Just make sure you have the right to use the photos you put in."}}]}]</script>
+</head>
+<body>
+<header class="site"><div class="nav">
+<a class="logo" href="index.html">Tool<span>Nest</span></a>
+<nav>
+<a href="index.html">Home</a>
+<a href="index.html#photo-studio">Photo Studio</a>
+<a href="index.html#documents-business">Documents &amp; Business</a>
+<a href="index.html#student-tools">Student Tools</a>
+<a href="blog.html">Blog</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav></div></header>
+<main class="wrap">
+<section class="panel">
+<span class="badge">Photo Studio</span>
+<h1>Photo Collage Maker</h1>
+<p style="color:var(--muted)">Combine 2 to 6 photos into one beautiful collage for Instagram, WhatsApp and printing.</p>
+<div class="drop-wrap">
+<label class="drop" id="drop" for="fileInput"><span class="big">📁</span><strong>Click to choose 2–6 photos</strong>
+<span class="drop-sub">or drag &amp; drop here — your file stays on your device</span>
+<span class="choose-btn">📷 Choose photos</span></label>
+<input type="file" class="file-input" id="fileInput" accept="image/*,.jpg,.jpeg,.png,.webp,.gif,.bmp,.heic,.heif" multiple>
+<div class="upload-error" id="uploadError" role="alert"></div>
+<p class="sample-row"><button type="button" class="sample-btn" id="sampleBtn">No photo handy? Try a sample photo</button></p>
+</div>
+<div id="controls" style="display:none">
+<label class="f">Layout</label>
+<div class="chiprow" id="layoutRow"></div>
+<div class="row">
+<div><label class="f" for="gap">Gap: <span id="gapVal">16</span>px</label>
+<input type="range" id="gap" min="0" max="60" value="16"></div>
+<div><label class="f" for="radius">Corner roundness: <span id="radVal">18</span>px</label>
+<input type="range" id="radius" min="0" max="60" value="18"></div>
+<div><label class="f" for="bg">Background</label>
+<input type="color" id="bg" value="#ffffff"></div>
+</div>
+<canvas id="collage" class="pad" style="cursor:default;margin-top:16px"></canvas>
+<p class="small" id="collageInfo"></p>
+<div class="btn-row">
+<button class="btn" id="dlPng">Download PNG</button>
+<button class="btn secondary" id="dlJpg">Download JPG</button>
+<button class="btn secondary" id="clearBtn">Clear photos</button>
+</div>
+</div>
+<div class="privacy-note"><span>🔒</span><span><strong>Private by design:</strong> this tool runs 100% in your browser. Your files are never uploaded to any server and never leave your device.</span></div>
+</section>
+<div class="ad-slot">Advertisement</div>
+<section class="panel">
+<h2>About this tool</h2>
+<p>A collage tells a story better than a single photo: before-and-after shots, a birthday with friends, a product shown from four angles, or a whole trip in one frame. Most collage apps, however, cover your pictures with watermarks, force you to create an account, or upload your personal photos to unknown servers. This collage maker does none of that. Pick 2 to 6 photos, choose a layout, and download a clean, high-resolution collage in seconds — right from your browser.</p>
+<p>Seven layouts cover the shapes people actually need: side-by-side comparisons, a 2×2 grid for Instagram, one big photo with smaller supporting shots, and a 3×2 grid for six memories at once. You control the gap between photos, how rounded the corners are, and the background colour, so the collage can match your feed, your brand or a printed card. Photos are fitted neatly into each frame without stretching, and because everything is processed on your own device, family photos and personal moments stay completely private.</p>
+<h2>How to use</h2>
+<ol><li>Click the upload box and choose 2 to 6 photos (you can select several at once).</li>
+<li>Pick a layout — the tool suggests one that matches your photo count.</li>
+<li>Adjust the gap, corner roundness and background colour until it looks right.</li>
+<li>Download as PNG for best quality or JPG for a smaller file.</li></ol>
+<h2>Features</h2>
+<ul><li>7 layouts for 2, 3, 4 and 6 photos, including 1-big-plus-small designs</li>
+<li>High-resolution output up to 1800 pixels wide — sharp on social media and in print</li>
+<li>Gap, rounded-corner and background-colour controls</li>
+<li>Photos fitted without stretching or squashing faces</li>
+<li>No watermark, no sign-up, and photos never leave your device</li></ul>
+</section>
+<section class="panel faq">
+<h2>Frequently asked questions</h2>
+<details><summary>Which layout is best for Instagram?</summary><p>The 2×2 grid (1400×1400) is square, which suits Instagram posts perfectly. “2 stacked” (1200×1500) matches Instagram&#x27;s taller portrait format, and “3 in a row” works well for wide banners and Facebook posts.</p></details>
+<details><summary>Will my photos be stretched?</summary><p>No. Each photo is centre-cropped to fill its frame while keeping its natural proportions, the same way Instagram crops. Faces and objects keep their correct shape.</p></details>
+<details><summary>Can I use the collage commercially, for my shop?</summary><p>Yes. The collages you create are yours to use anywhere, including product posts for a business. Just make sure you have the right to use the photos you put in.</p></details>
+</section>
+<div class="ad-slot">Advertisement</div>
+</main>
+<script>
+function fmtBytes(b){if(!b&&b!==0)return'—';if(b<1024)return b+' B';if(b<1048576)return(b/1024).toFixed(1)+' KB';return(b/1048576).toFixed(2)+' MB';}
+function downloadBlob(blob,name){var url=URL.createObjectURL(blob);var a=document.createElement('a');a.href=url;a.download=name;a.rel='noopener';document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(url);a.remove();},60000);}
+function showUploadError(msg){var boxes=document.querySelectorAll('.upload-error'),target=null;
+for(var i=0;i<boxes.length;i++){var v=boxes[i].closest?boxes[i].closest('.view'):null;
+if(!v||v.style.display!=='none'){target=boxes[i];break;}}
+if(!target&&boxes.length)target=boxes[0];
+if(target){target.textContent=msg;target.classList.add('show');}
+else alert(msg);}
+function clearUploadError(){var boxes=document.querySelectorAll('.upload-error');
+for(var i=0;i<boxes.length;i++){boxes[i].classList.remove('show');boxes[i].textContent='';}}
+function loadImageFile(file,cb){var url=URL.createObjectURL(file);var img=new Image();
+img.onload=function(){clearUploadError();cb(img,url);};
+img.onerror=function(){URL.revokeObjectURL(url);
+showUploadError('⚠ This photo could not be opened. It may be an iPhone HEIC photo or a damaged file. Please try a JPG or PNG photo instead — on iPhone you can set Settings → Camera → Formats → Most Compatible so new photos save as JPG.');};
+img.src=url;}
+function makeSamplePhoto(n,cb){var hues=[['#7ec8e3','#fdf3d8','#3a7d44'],['#f6c177','#fde8e9','#7d3a5c'],['#a8d8b9','#eef7ee','#2f5d50']];
+var c=document.createElement('canvas');c.width=900;c.height=675;var x=c.getContext('2d');var p=hues[n%hues.length];
+var g=x.createLinearGradient(0,0,0,675);g.addColorStop(0,p[0]);g.addColorStop(.62,p[1]);g.addColorStop(.63,p[2]);g.addColorStop(1,p[2]);
+x.fillStyle=g;x.fillRect(0,0,900,675);
+x.fillStyle='#ffd93d';x.beginPath();x.arc(730,130,62,0,7);x.fill();
+x.fillStyle='rgba(255,255,255,.92)';[[180,110,58],[245,95,72],[315,112,50],[520,80,44],[575,70,54]].forEach(function(cl){x.beginPath();x.arc(cl[0],cl[1],cl[2],0,7);x.fill();});
+x.fillStyle='#5b8c5a';x.beginPath();x.moveTo(0,470);x.lineTo(260,300);x.lineTo(520,470);x.closePath();x.fill();
+x.fillStyle='#47704a';x.beginPath();x.moveTo(360,470);x.lineTo(640,320);x.lineTo(900,470);x.closePath();x.fill();
+x.fillStyle='#8a5a3b';x.fillRect(120,470,26,90);x.fillStyle='#2e6b34';x.beginPath();x.arc(133,440,62,0,7);x.fill();
+x.fillStyle='#fff8ec';x.fillRect(560,455,190,130);x.fillStyle='#b5452f';
+x.beginPath();x.moveTo(540,458);x.lineTo(655,385);x.lineTo(770,458);x.closePath();x.fill();
+x.fillStyle='#5b3a29';x.fillRect(632,505,48,80);x.fillStyle='#ffe9a8';x.fillRect(585,485,36,36);x.fillRect(695,485,36,36);
+x.fillStyle='rgba(15,42,74,.88)';x.fillRect(0,600,900,75);
+x.fillStyle='#fff';x.font='bold 34px Arial,sans-serif';x.textAlign='center';
+x.fillText('ToolNest Sample Photo '+(n+1),450,648);
+c.toBlob(function(b){if(!b){cb(null);return;}
+var f;try{f=new File([b],'sample-photo-'+(n+1)+'.jpg',{type:'image/jpeg'});}
+catch(e){f=b;f.name='sample-photo-'+(n+1)+'.jpg';}
+cb(f);},'image/jpeg',0.92);}
+function setupDrop(dropId,inputId,onFile){var drop=document.getElementById(dropId),input=document.getElementById(inputId);if(!drop||!input)return;
+/* No JS input.click(): the drop zone is a <label for=inputId>, so tapping it
+   opens the gallery natively — reliable in mobile WebViews that block
+   programmatic clicks on hidden file inputs. */
+input.addEventListener('change',function(){
+var files=Array.prototype.slice.call(input.files);
+input.value='';
+if(files.length){clearUploadError();onFile(files);}});
+['dragover','dragenter'].forEach(function(e){drop.addEventListener(e,function(ev){ev.preventDefault();drop.classList.add('over');});});
+['dragleave','drop'].forEach(function(e){drop.addEventListener(e,function(ev){ev.preventDefault();drop.classList.remove('over');});});
+drop.addEventListener('drop',function(ev){var files=Array.prototype.slice.call(ev.dataTransfer.files);
+if(files.length){clearUploadError();onFile(files);}});
+var sampleBtn=document.getElementById(inputId.replace(/fileInput$/,'sampleBtn'));
+if(sampleBtn){sampleBtn.addEventListener('click',function(){
+var count=input.multiple?3:1,out=[],done=0;
+for(var i=0;i<count;i++)(function(n){makeSamplePhoto(n,function(f){
+if(f)out[n]=f;done++;
+if(done===count){var files=out.filter(Boolean);
+if(files.length){clearUploadError();onFile(files);}}});})(i);});}}
+function baseName(name){return name.replace(/\.[^.]+$/,'')||'image';}
+function copyText(text,btn){function done(){if(btn){var o=btn.textContent;btn.textContent='Copied ✓';setTimeout(function(){btn.textContent=o;},1600);}}
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(done).catch(function(){fallback();});}else fallback();
+function fallback(){var t=document.createElement('textarea');t.value=text;document.body.appendChild(t);t.select();try{document.execCommand('copy');}catch(e){}t.remove();done();}}
+
+function rr(ctx,x,y,w,h,r){r=Math.min(r,w/2,h/2);ctx.beginPath();ctx.moveTo(x+r,y);
+ctx.arcTo(x+w,y,x+w,y+h,r);ctx.arcTo(x+w,y+h,x,y+h,r);ctx.arcTo(x,y+h,x,y,r);ctx.arcTo(x,y,x+w,y,r);ctx.closePath();}
+function drawCover(ctx,img,x,y,w,h){var s=Math.max(w/img.naturalWidth,h/img.naturalHeight);
+var dw=img.naturalWidth*s,dh=img.naturalHeight*s;ctx.drawImage(img,x+(w-dw)/2,y+(h-dh)/2,dw,dh);}
+function canvasDownload(canvas,name,type,q){canvas.toBlob(function(b){if(b)downloadBlob(b,name);},type||'image/png',q);}
+</script>
+<script>
+var LAYOUTS=[
+{name:'2 side by side',w:1600,h:1000,rects:[[0,0,.5,1],[.5,0,.5,1]]},
+{name:'2 stacked',w:1200,h:1500,rects:[[0,0,1,.5],[0,.5,1,.5]]},
+{name:'3 in a row',w:1800,h:900,rects:[[0,0,1/3,1],[1/3,0,1/3,1],[2/3,0,1/3,1]]},
+{name:'1 big + 2 small',w:1600,h:1100,rects:[[0,0,.62,1],[.62,0,.38,.5],[.62,.5,.38,.5]]},
+{name:'2 × 2 grid',w:1400,h:1400,rects:[[0,0,.5,.5],[.5,0,.5,.5],[0,.5,.5,.5],[.5,.5,.5,.5]]},
+{name:'1 big + 3 small',w:1600,h:1200,rects:[[0,0,.6,1],[.6,0,.4,1/3],[.6,1/3,.4,1/3],[.6,2/3,.4,1/3]]},
+{name:'3 × 2 grid',w:1800,h:1200,rects:[[0,0,1/3,.5],[1/3,0,1/3,.5],[2/3,0,1/3,.5],[0,.5,1/3,.5],[1/3,.5,1/3,.5],[2/3,.5,1/3,.5]]}];
+var images=[],layoutIdx=4;
+var row=document.getElementById('layoutRow');
+LAYOUTS.forEach(function(L,i){var b=document.createElement('button');b.className='chip';
+b.textContent=L.name;b.addEventListener('click',function(){layoutIdx=i;render();});row.appendChild(b);});
+setupDrop('drop','fileInput',function(files){
+Array.prototype.slice.call(files,0,6).forEach(function(f){
+loadImageFile(f,function(img){images.push(img);
+var best=LAYOUTS.findIndex(function(L){return L.rects.length===Math.min(images.length,6);});
+if(best>-1)layoutIdx=best;
+document.getElementById('controls').style.display='block';render();});});});
+['gap','radius','bg'].forEach(function(id){document.getElementById(id).addEventListener('input',render);});
+function render(){if(!images.length)return;
+var L=LAYOUTS[layoutIdx],gap=+document.getElementById('gap').value,
+rad=+document.getElementById('radius').value,bg=document.getElementById('bg').value;
+document.getElementById('gapVal').textContent=gap;
+document.getElementById('radVal').textContent=rad;
+Array.prototype.forEach.call(row.children,function(b,i){b.classList.toggle('on',i===layoutIdx);});
+var c=document.getElementById('collage');c.width=L.w;c.height=L.h;
+var ctx=c.getContext('2d');ctx.fillStyle=bg;ctx.fillRect(0,0,L.w,L.h);
+L.rects.forEach(function(r,i){var img=images[i%images.length];
+var x=r[0]*L.w+gap/2,y=r[1]*L.h+gap/2,w=r[2]*L.w-gap,h=r[3]*L.h-gap;
+ctx.save();rr(ctx,x,y,w,h,rad);ctx.clip();drawCover(ctx,img,x,y,w,h);ctx.restore();});
+document.getElementById('collageInfo').textContent=images.length+' photo(s) · collage size '+L.w+' × '+L.h+' px'+
+(images.length<L.rects.length?' · add more photos or pick a smaller layout':'');}
+document.getElementById('dlPng').addEventListener('click',function(){
+canvasDownload(document.getElementById('collage'),'toolnest-collage.png');});
+document.getElementById('dlJpg').addEventListener('click',function(){
+canvasDownload(document.getElementById('collage'),'toolnest-collage.jpg','image/jpeg',0.92);});
+document.getElementById('clearBtn').addEventListener('click',function(){images=[];
+document.getElementById('controls').style.display='none';});
+</script>
+
+<footer class="site"><div class="foot">
+<div style="max-width:300px"><h4>ToolNest</h4><p style="font-size:.94rem">Free, fast online tools that run entirely in your browser. No sign-up, no uploads, no waiting.</p></div>
+<div><h4>Popular Tools</h4>
+<a href="passport-photo-maker.html">Passport Photo Maker</a>
+<a href="image-to-text-ocr.html">Image to Text (OCR)</a>
+<a href="cgpa-calculator.html">CGPA Calculator</a>
+<a href="urdu-keyboard.html">Urdu Keyboard</a>
+<a href="whatsapp-link-generator.html">WhatsApp Link Generator</a></div>
+<div><h4>Company</h4>
+<a href="about.html">About Us</a>
+<a href="blog.html">Blog &amp; Guides</a>
+<a href="contact.html">Contact</a>
+<a href="privacy-policy.html">Privacy Policy</a>
+<a href="terms.html">Terms of Use</a></div>
+</div>
+<div class="copy"><span>© 2026 ToolNest. All rights reserved.</span><span>Made by Zuni</span></div>
+</footer>
+</body>
+</html>

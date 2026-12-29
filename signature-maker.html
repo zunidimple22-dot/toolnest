@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Signature Maker | ToolNest</title>
+<meta name="description" content="Create a digital signature free: draw with mouse or finger, or type your name in a script style. Download transparent PNG for PDFs, forms and documents. Private, in your browser.">
+<link rel="canonical" href="https://zunidimple22-dot.github.io/toolnest/signature-maker.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ToolNest">
+<meta property="og:title" content="Signature Maker | ToolNest">
+<meta property="og:description" content="Create a digital signature free: draw with mouse or finger, or type your name in a script style. Download transparent PNG for PDFs, forms and documents. Private, in your browser.">
+<meta property="og:url" content="https://zunidimple22-dot.github.io/toolnest/signature-maker.html">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Signature Maker", "url": "https://zunidimple22-dot.github.io/toolnest/signature-maker.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (web browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Create a digital signature free: draw with mouse or finger, or type your name in a script style. Download transparent PNG for PDFs, forms and documents. Private, in your browser."}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is a signature image legally valid?", "acceptedAnswer": {"@type": "Answer", "text": "For everyday forms, applications and internal documents, an inserted signature image is widely accepted. For high-value legal contracts, banks and courts may require a certified digital signature or a hand-signed original \u2014 check what the receiving organisation requires."}}, {"@type": "Question", "name": "Why transparent PNG instead of JPG?", "acceptedAnswer": {"@type": "Answer", "text": "A JPG has a solid white background that covers text and lines underneath when placed on a document. A transparent PNG contains only the ink, so it blends into any page exactly like a real pen signature."}}, {"@type": "Question", "name": "How do I add the signature to a PDF?", "acceptedAnswer": {"@type": "Answer", "text": "Open the PDF in a reader that supports image insertion or annotation (such as Adobe Acrobat Reader's Fill & Sign, or Word/Google Docs for documents), insert the PNG, drag it onto the signature line and resize. Then save or export the final PDF."}}]}]</script>
+</head>
+<body>
+<header class="site"><div class="nav">
+<a class="logo" href="index.html">Tool<span>Nest</span></a>
+<nav>
+<a href="index.html">Home</a>
+<a href="index.html#photo-studio">Photo Studio</a>
+<a href="index.html#documents-business">Documents &amp; Business</a>
+<a href="index.html#student-tools">Student Tools</a>
+<a href="blog.html">Blog</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav></div></header>
+<main class="wrap">
+<section class="panel">
+<span class="badge">Documents &amp; Business</span>
+<h1>Signature Maker</h1>
+<p style="color:var(--muted)">Draw your signature and download it as a transparent PNG for documents and forms.</p>
+
+<div class="chiprow">
+<button class="chip on" id="modeDraw">Draw signature</button>
+<button class="chip" id="modeType">Type my name</button>
+</div>
+<div id="drawMode">
+<canvas id="sigPad" class="pad" width="900" height="340"></canvas>
+<div class="row">
+<div><label class="f" for="penColor">Pen colour</label>
+<select id="penColor"><option value="#1a2a6c" selected>Blue ink</option>
+<option value="#111111">Black ink</option><option value="#0e7c86">Teal</option></select></div>
+<div><label class="f" for="penWidth">Pen thickness: <span id="pwVal">4</span></label>
+<input type="range" id="penWidth" min="2" max="9" value="4"></div>
+</div>
+<div class="btn-row">
+<button class="btn secondary" id="undoBtn">Undo stroke</button>
+<button class="btn secondary" id="clearBtn">Clear</button>
+</div>
+</div>
+<div id="typeMode" style="display:none">
+<label class="f" for="typedName">Your name</label>
+<input type="text" id="typedName" placeholder="e.g. Zunairah Zahid">
+<canvas id="typePad" class="pad" width="900" height="340" style="margin-top:14px;cursor:default"></canvas>
+</div>
+<div class="btn-row">
+<button class="btn" id="dlTransparent">Download transparent PNG</button>
+<button class="btn secondary" id="dlWhite">Download white-background PNG</button>
+</div>
+<p class="small" style="margin-top:10px">Transparent PNG is best for placing over PDFs and documents — only the ink shows, no white box.</p>
+
+<div class="privacy-note"><span>🔒</span><span><strong>Private by design:</strong> this tool runs 100% in your browser. Your files are never uploaded to any server and never leave your device.</span></div>
+</section>
+<div class="ad-slot">Advertisement</div>
+<section class="panel">
+<h2>About this tool</h2>
+<p>Online forms, university applications, job documents and PDFs increasingly ask you to “sign and upload” — but printing, signing with a pen and scanning again is slow, and many people no longer own a printer or scanner. This signature maker creates a clean digital signature image in seconds. Draw it with your finger on a phone or your mouse on a computer, just like signing on paper, or type your name and let the tool render it in an elegant script style.</p>
+<p>The download is a transparent PNG, which is the format that matters: place it over a PDF, Word document or form and only the ink appears — no ugly white rectangle covering the text underneath. The tool automatically trims empty space around your signature, offers blue or black ink, and includes undo if a stroke goes wrong. Your signature is created entirely in your browser and never uploaded anywhere, which is essential — a signature is sensitive personal data and should never sit on a stranger&#x27;s server.</p>
+<h2>How to use</h2>
+<ol><li>Draw your signature with finger or mouse, or switch to “Type my name” for a script-style signature.</li>
+<li>Pick blue or black ink and adjust the pen thickness; use Undo to fix mistakes.</li>
+<li>Download the transparent PNG and insert it into your PDF or document.</li>
+<li>Resize it in the document to sit naturally on the signature line.</li></ol>
+<h2>Features</h2>
+<ul><li>Draw with finger, mouse or stylus — smooth, natural strokes</li>
+<li>Typed-name mode in an elegant script style</li>
+<li>Transparent PNG output with automatic trimming</li>
+<li>Blue/black ink, adjustable thickness, undo and clear</li>
+<li>Completely private — your signature never leaves your device</li></ul>
+</section>
+<section class="panel faq">
+<h2>Frequently asked questions</h2>
+<details><summary>Is a signature image legally valid?</summary><p>For everyday forms, applications and internal documents, an inserted signature image is widely accepted. For high-value legal contracts, banks and courts may require a certified digital signature or a hand-signed original — check what the receiving organisation requires.</p></details>
+<details><summary>Why transparent PNG instead of JPG?</summary><p>A JPG has a solid white background that covers text and lines underneath when placed on a document. A transparent PNG contains only the ink, so it blends into any page exactly like a real pen signature.</p></details>
+<details><summary>How do I add the signature to a PDF?</summary><p>Open the PDF in a reader that supports image insertion or annotation (such as Adobe Acrobat Reader&#x27;s Fill &amp; Sign, or Word/Google Docs for documents), insert the PNG, drag it onto the signature line and resize. Then save or export the final PDF.</p></details>
+</section>
+<div class="ad-slot">Advertisement</div>
+</main>
+<script>
+function fmtBytes(b){if(!b&&b!==0)return'—';if(b<1024)return b+' B';if(b<1048576)return(b/1024).toFixed(1)+' KB';return(b/1048576).toFixed(2)+' MB';}
+function downloadBlob(blob,name){var url=URL.createObjectURL(blob);var a=document.createElement('a');a.href=url;a.download=name;a.rel='noopener';document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(url);a.remove();},60000);}
+function showUploadError(msg){var boxes=document.querySelectorAll('.upload-error'),target=null;
+for(var i=0;i<boxes.length;i++){var v=boxes[i].closest?boxes[i].closest('.view'):null;
+if(!v||v.style.display!=='none'){target=boxes[i];break;}}
+if(!target&&boxes.length)target=boxes[0];
+if(target){target.textContent=msg;target.classList.add('show');}
+else alert(msg);}
+function clearUploadError(){var boxes=document.querySelectorAll('.upload-error');
+for(var i=0;i<boxes.length;i++){boxes[i].classList.remove('show');boxes[i].textContent='';}}
+function loadImageFile(file,cb){var url=URL.createObjectURL(file);var img=new Image();
+img.onload=function(){clearUploadError();cb(img,url);};
+img.onerror=function(){URL.revokeObjectURL(url);
+showUploadError('⚠ This photo could not be opened. It may be an iPhone HEIC photo or a damaged file. Please try a JPG or PNG photo instead — on iPhone you can set Settings → Camera → Formats → Most Compatible so new photos save as JPG.');};
+img.src=url;}
+function makeSamplePhoto(n,cb){var hues=[['#7ec8e3','#fdf3d8','#3a7d44'],['#f6c177','#fde8e9','#7d3a5c'],['#a8d8b9','#eef7ee','#2f5d50']];
+var c=document.createElement('canvas');c.width=900;c.height=675;var x=c.getContext('2d');var p=hues[n%hues.length];
+var g=x.createLinearGradient(0,0,0,675);g.addColorStop(0,p[0]);g.addColorStop(.62,p[1]);g.addColorStop(.63,p[2]);g.addColorStop(1,p[2]);
+x.fillStyle=g;x.fillRect(0,0,900,675);
+x.fillStyle='#ffd93d';x.beginPath();x.arc(730,130,62,0,7);x.fill();
+x.fillStyle='rgba(255,255,255,.92)';[[180,110,58],[245,95,72],[315,112,50],[520,80,44],[575,70,54]].forEach(function(cl){x.beginPath();x.arc(cl[0],cl[1],cl[2],0,7);x.fill();});
+x.fillStyle='#5b8c5a';x.beginPath();x.moveTo(0,470);x.lineTo(260,300);x.lineTo(520,470);x.closePath();x.fill();
+x.fillStyle='#47704a';x.beginPath();x.moveTo(360,470);x.lineTo(640,320);x.lineTo(900,470);x.closePath();x.fill();
+x.fillStyle='#8a5a3b';x.fillRect(120,470,26,90);x.fillStyle='#2e6b34';x.beginPath();x.arc(133,440,62,0,7);x.fill();
+x.fillStyle='#fff8ec';x.fillRect(560,455,190,130);x.fillStyle='#b5452f';
+x.beginPath();x.moveTo(540,458);x.lineTo(655,385);x.lineTo(770,458);x.closePath();x.fill();
+x.fillStyle='#5b3a29';x.fillRect(632,505,48,80);x.fillStyle='#ffe9a8';x.fillRect(585,485,36,36);x.fillRect(695,485,36,36);
+x.fillStyle='rgba(15,42,74,.88)';x.fillRect(0,600,900,75);
+x.fillStyle='#fff';x.font='bold 34px Arial,sans-serif';x.textAlign='center';
+x.fillText('ToolNest Sample Photo '+(n+1),450,648);
+c.toBlob(function(b){if(!b){cb(null);return;}
+var f;try{f=new File([b],'sample-photo-'+(n+1)+'.jpg',{type:'image/jpeg'});}
+catch(e){f=b;f.name='sample-photo-'+(n+1)+'.jpg';}
+cb(f);},'image/jpeg',0.92);}
+function setupDrop(dropId,inputId,onFile){var drop=document.getElementById(dropId),input=document.getElementById(inputId);if(!drop||!input)return;
+/* No JS input.click(): the drop zone is a <label for=inputId>, so tapping it
+   opens the gallery natively — reliable in mobile WebViews that block
+   programmatic clicks on hidden file inputs. */
+input.addEventListener('change',function(){
+var files=Array.prototype.slice.call(input.files);
+input.value='';
+if(files.length){clearUploadError();onFile(files);}});
+['dragover','dragenter'].forEach(function(e){drop.addEventListener(e,function(ev){ev.preventDefault();drop.classList.add('over');});});
+['dragleave','drop'].forEach(function(e){drop.addEventListener(e,function(ev){ev.preventDefault();drop.classList.remove('over');});});
+drop.addEventListener('drop',function(ev){var files=Array.prototype.slice.call(ev.dataTransfer.files);
+if(files.length){clearUploadError();onFile(files);}});
+var sampleBtn=document.getElementById(inputId.replace(/fileInput$/,'sampleBtn'));
+if(sampleBtn){sampleBtn.addEventListener('click',function(){
+var count=input.multiple?3:1,out=[],done=0;
+for(var i=0;i<count;i++)(function(n){makeSamplePhoto(n,function(f){
+if(f)out[n]=f;done++;
+if(done===count){var files=out.filter(Boolean);
+if(files.length){clearUploadError();onFile(files);}}});})(i);});}}
+function baseName(name){return name.replace(/\.[^.]+$/,'')||'image';}
+function copyText(text,btn){function done(){if(btn){var o=btn.textContent;btn.textContent='Copied ✓';setTimeout(function(){btn.textContent=o;},1600);}}
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(done).catch(function(){fallback();});}else fallback();
+function fallback(){var t=document.createElement('textarea');t.value=text;document.body.appendChild(t);t.select();try{document.execCommand('copy');}catch(e){}t.remove();done();}}
+
+function rr(ctx,x,y,w,h,r){r=Math.min(r,w/2,h/2);ctx.beginPath();ctx.moveTo(x+r,y);
+ctx.arcTo(x+w,y,x+w,y+h,r);ctx.arcTo(x+w,y+h,x,y+h,r);ctx.arcTo(x,y+h,x,y,r);ctx.arcTo(x,y,x+w,y,r);ctx.closePath();}
+function drawCover(ctx,img,x,y,w,h){var s=Math.max(w/img.naturalWidth,h/img.naturalHeight);
+var dw=img.naturalWidth*s,dh=img.naturalHeight*s;ctx.drawImage(img,x+(w-dw)/2,y+(h-dh)/2,dw,dh);}
+function canvasDownload(canvas,name,type,q){canvas.toBlob(function(b){if(b)downloadBlob(b,name);},type||'image/png',q);}
+</script>
+<script>
+var mode='draw',strokes=[],current=null;
+var pad=document.getElementById('sigPad'),pctx=pad.getContext('2d');
+pctx.lineCap='round';pctx.lineJoin='round';
+function redraw(){pctx.clearRect(0,0,pad.width,pad.height);
+strokes.forEach(function(st){if(st.points.length<2)return;
+pctx.strokeStyle=st.color;pctx.lineWidth=st.width;pctx.beginPath();
+pctx.moveTo(st.points[0].x,st.points[0].y);
+st.points.forEach(function(p){pctx.lineTo(p.x,p.y);});pctx.stroke();});}
+function padPos(e){var r=pad.getBoundingClientRect();
+return{x:(e.clientX-r.left)*pad.width/r.width,
+y:(e.clientY-r.top)*pad.height/r.height};}
+pad.addEventListener('pointerdown',function(e){e.preventDefault();
+current={color:document.getElementById('penColor').value,
+width:+document.getElementById('penWidth').value,points:[padPos(e)]};
+strokes.push(current);pad.setPointerCapture(e.pointerId);});
+pad.addEventListener('pointermove',function(e){if(!current)return;
+current.points.push(padPos(e));redraw();});
+['pointerup','pointercancel'].forEach(function(ev){
+pad.addEventListener(ev,function(){current=null;});});
+document.getElementById('penWidth').addEventListener('input',function(){
+document.getElementById('pwVal').textContent=this.value;});
+document.getElementById('undoBtn').addEventListener('click',function(){
+strokes.pop();redraw();});
+document.getElementById('clearBtn').addEventListener('click',function(){
+strokes=[];redraw();});
+function setMode(m){mode=m;
+document.getElementById('drawMode').style.display=m==='draw'?'block':'none';
+document.getElementById('typeMode').style.display=m==='type'?'block':'none';
+document.getElementById('modeDraw').classList.toggle('on',m==='draw');
+document.getElementById('modeType').classList.toggle('on',m==='type');}
+document.getElementById('modeDraw').addEventListener('click',function(){setMode('draw');});
+document.getElementById('modeType').addEventListener('click',function(){setMode('type');drawTyped();});
+function drawTyped(){var c=document.getElementById('typePad'),ctx=c.getContext('2d');
+ctx.clearRect(0,0,c.width,c.height);
+var name=document.getElementById('typedName').value.trim()||'Your Name';
+ctx.fillStyle=document.getElementById('penColor').value;
+ctx.textAlign='center';ctx.textBaseline='middle';
+var size=110;ctx.font='italic 600 '+size+'px "Segoe Script","Brush Script MT","Snell Roundhand",cursive';
+while(ctx.measureText(name).width>c.width-60&&size>30){size-=6;
+ctx.font='italic 600 '+size+'px "Segoe Script","Brush Script MT","Snell Roundhand",cursive';}
+ctx.fillText(name,c.width/2,c.height/2);}
+document.getElementById('typedName').addEventListener('input',drawTyped);
+document.getElementById('penColor').addEventListener('change',drawTyped);
+function trimmedCanvas(src,whiteBg){
+var ctx=src.getContext('2d');
+var data=ctx.getImageData(0,0,src.width,src.height).data;
+var minX=src.width,minY=src.height,maxX=0,maxY=0,found=false;
+for(var y=0;y<src.height;y++)for(var x=0;x<src.width;x++){
+if(data[(y*src.width+x)*4+3]>10){found=true;
+if(x<minX)minX=x;if(x>maxX)maxX=x;if(y<minY)minY=y;if(y>maxY)maxY=y;}}
+if(!found)return null;
+var padPx=24;
+minX=Math.max(0,minX-padPx);minY=Math.max(0,minY-padPx);
+maxX=Math.min(src.width,maxX+padPx);maxY=Math.min(src.height,maxY+padPx);
+var out=document.createElement('canvas');
+out.width=maxX-minX;out.height=maxY-minY;
+var octx=out.getContext('2d');
+if(whiteBg){octx.fillStyle='#ffffff';octx.fillRect(0,0,out.width,out.height);}
+octx.drawImage(src,minX,minY,out.width,out.height,0,0,out.width,out.height);
+return out;}
+function downloadSig(whiteBg){
+var src=mode==='draw'?pad:document.getElementById('typePad');
+var out=trimmedCanvas(src,whiteBg);
+if(!out){alert('Please draw or type your signature first.');return;}
+canvasDownload(out,whiteBg?'signature-white.png':'signature-transparent.png');}
+document.getElementById('dlTransparent').addEventListener('click',function(){downloadSig(false);});
+document.getElementById('dlWhite').addEventListener('click',function(){downloadSig(true);});
+drawTyped();
+</script>
+
+<footer class="site"><div class="foot">
+<div style="max-width:300px"><h4>ToolNest</h4><p style="font-size:.94rem">Free, fast online tools that run entirely in your browser. No sign-up, no uploads, no waiting.</p></div>
+<div><h4>Popular Tools</h4>
+<a href="passport-photo-maker.html">Passport Photo Maker</a>
+<a href="image-to-text-ocr.html">Image to Text (OCR)</a>
+<a href="cgpa-calculator.html">CGPA Calculator</a>
+<a href="urdu-keyboard.html">Urdu Keyboard</a>
+<a href="whatsapp-link-generator.html">WhatsApp Link Generator</a></div>
+<div><h4>Company</h4>
+<a href="about.html">About Us</a>
+<a href="blog.html">Blog &amp; Guides</a>
+<a href="contact.html">Contact</a>
+<a href="privacy-policy.html">Privacy Policy</a>
+<a href="terms.html">Terms of Use</a></div>
+</div>
+<div class="copy"><span>© 2026 ToolNest. All rights reserved.</span><span>Made by Zuni</span></div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zunidimple22-dot.github.io/toolnest/sitemap.xml

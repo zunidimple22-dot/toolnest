@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Photo Privacy Cleaner | ToolNest</title>
+<meta name="description" content="Remove EXIF metadata from photos free: strip GPS location, camera model and timestamps hidden inside your images before posting online. Private, in your browser.">
+<link rel="canonical" href="https://zunidimple22-dot.github.io/toolnest/photo-privacy-cleaner.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ToolNest">
+<meta property="og:title" content="Photo Privacy Cleaner | ToolNest">
+<meta property="og:description" content="Remove EXIF metadata from photos free: strip GPS location, camera model and timestamps hidden inside your images before posting online. Private, in your browser.">
+<meta property="og:url" content="https://zunidimple22-dot.github.io/toolnest/photo-privacy-cleaner.html">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Photo Privacy Cleaner", "url": "https://zunidimple22-dot.github.io/toolnest/photo-privacy-cleaner.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (web browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Remove EXIF metadata from photos free: strip GPS location, camera model and timestamps hidden inside your images before posting online. Private, in your browser."}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do WhatsApp and Facebook already remove this data?", "acceptedAnswer": {"@type": "Answer", "text": "Most big social apps strip EXIF data when they compress your photo. But email attachments, Google Drive links, marketplace uploads, blogs and \u201csend as document/file\u201d options usually keep the original file \u2014 metadata included. Cleaning first is the safe habit."}}, {"@type": "Question", "name": "Will cleaning change how my photo looks?", "acceptedAnswer": {"@type": "Answer", "text": "No. The image is redrawn at full resolution and saved at high quality (94%), so it looks the same. Only the invisible metadata layer is removed."}}, {"@type": "Question", "name": "Can this tool show me the GPS location inside my photo?", "acceptedAnswer": {"@type": "Answer", "text": "This tool focuses on removing metadata rather than displaying it. Whether or not your specific photo contains GPS data, the cleaned copy is guaranteed to contain none \u2014 that is the protection that matters before sharing."}}]}]</script>
+</head>
+<body>
+<header class="site"><div class="nav">
+<a class="logo" href="index.html">Tool<span>Nest</span></a>
+<nav>
+<a href="index.html">Home</a>
+<a href="index.html#photo-studio">Photo Studio</a>
+<a href="index.html#documents-business">Documents &amp; Business</a>
+<a href="index.html#student-tools">Student Tools</a>
+<a href="blog.html">Blog</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav></div></header>
+<main class="wrap">
+<section class="panel">
+<span class="badge">Photo Studio</span>
+<h1>Photo Privacy Cleaner</h1>
+<p style="color:var(--muted)">Remove hidden location and camera data (EXIF metadata) from your photos before sharing.</p>
+<div class="drop-wrap">
+<label class="drop" id="drop" for="fileInput"><span class="big">📁</span><strong>Click to choose a photo</strong>
+<span class="drop-sub">or drag &amp; drop here — your file stays on your device</span>
+<span class="choose-btn">📷 Choose photo</span></label>
+<input type="file" class="file-input" id="fileInput" accept="image/*,.jpg,.jpeg,.png,.webp,.gif,.bmp,.heic,.heif">
+<div class="upload-error" id="uploadError" role="alert"></div>
+<p class="sample-row"><button type="button" class="sample-btn" id="sampleBtn">No photo handy? Try a sample photo</button></p>
+</div>
+<div id="controls" style="display:none">
+<img id="preview" class="preview-img" alt="Your photo">
+<div class="stats">
+<div class="stat"><b id="fName" style="font-size:1rem;word-break:break-all">—</b><span>File name</span></div>
+<div class="stat"><b id="fSize">—</b><span>File size</span></div>
+<div class="stat"><b id="fDims">—</b><span>Dimensions</span></div>
+<div class="stat"><b id="fType">—</b><span>Format</span></div>
+</div>
+<div class="result show" style="margin-top:16px">
+<strong>What gets removed:</strong> GPS location coordinates, date &amp; time the photo was taken,
+camera/phone model, software tags and thumbnail data hidden inside the file (EXIF metadata).
+The visible photo itself stays the same.
+</div>
+<div class="btn-row"><button class="btn" id="dlBtn">Download cleaned photo</button></div>
+</div>
+<div class="privacy-note"><span>🔒</span><span><strong>Private by design:</strong> this tool runs 100% in your browser. Your files are never uploaded to any server and never leave your device.</span></div>
+</section>
+<div class="ad-slot">Advertisement</div>
+<section class="panel">
+<h2>About this tool</h2>
+<p>Every photo your phone takes quietly stores extra information inside the file: the exact GPS coordinates where it was taken, the date and time, your phone model, and sometimes even a small hidden thumbnail. This hidden data is called EXIF metadata. When you send the original photo file — by email, a document upload, or a website that keeps originals — anyone who receives it can read that metadata and learn where you live, where your children study, or when you were away from home.</p>
+<p>This privacy cleaner removes that hidden layer. It rebuilds your photo pixel-by-pixel into a brand-new file, so location tags, timestamps, camera details and thumbnails simply do not exist in the copy you download — while the visible picture stays exactly the same, at full resolution. Run photos through it before posting them on a blog or marketplace listing, sending them to strangers, or uploading them anywhere that preserves original files. And because the cleaning happens in your browser, the original photo with your location data is never uploaded to a server in the first place.</p>
+<h2>How to use</h2>
+<ol><li>Click the upload box and choose the photo you plan to share.</li>
+<li>Check the file details shown, then click “Download cleaned photo”.</li>
+<li>Share the cleaned copy instead of the original — the picture looks identical, but the hidden data is gone.</li></ol>
+<h2>Features</h2>
+<ul><li>Removes GPS location, timestamps, device model and EXIF tags</li>
+<li>Photo rebuilt pixel-by-pixel, so no metadata can survive</li>
+<li>Full resolution kept — no visible quality loss</li>
+<li>Works for JPG and PNG photos from any phone or camera</li>
+<li>Private by design — the original never leaves your device</li></ul>
+</section>
+<section class="panel faq">
+<h2>Frequently asked questions</h2>
+<details><summary>Do WhatsApp and Facebook already remove this data?</summary><p>Most big social apps strip EXIF data when they compress your photo. But email attachments, Google Drive links, marketplace uploads, blogs and “send as document/file” options usually keep the original file — metadata included. Cleaning first is the safe habit.</p></details>
+<details><summary>Will cleaning change how my photo looks?</summary><p>No. The image is redrawn at full resolution and saved at high quality (94%), so it looks the same. Only the invisible metadata layer is removed.</p></details>
+<details><summary>Can this tool show me the GPS location inside my photo?</summary><p>This tool focuses on removing metadata rather than displaying it. Whether or not your specific photo contains GPS data, the cleaned copy is guaranteed to contain none — that is the protection that matters before sharing.</p></details>
+</section>
+<div class="ad-slot">Advertisement</div>
+</main>
+<script>
+function fmtBytes(b){if(!b&&b!==0)return'—';if(b<1024)return b+' B';if(b<1048576)return(b/1024).toFixed(1)+' KB';return(b/1048576).toFixed(2)+' MB';}
+function downloadBlob(blob,name){var url=URL.createObjectURL(blob);var a=document.createElement('a');a.href=url;a.download=name;a.rel='noopener';document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(url);a.remove();},60000);}
+function showUploadError(msg){var boxes=document.querySelectorAll('.upload-error'),target=null;
+for(var i=0;i<boxes.length;i++){var v=boxes[i].closest?boxes[i].closest('.view'):null;
+if(!v||v.style.display!=='none'){target=boxes[i];break;}}
+if(!target&&boxes.length)target=boxes[0];
+if(target){target.textContent=msg;target.classList.add('show');}
+else alert(msg);}
+function clearUploadError(){var boxes=document.querySelectorAll('.upload-error');
+for(var i=0;i<boxes.length;i++){boxes[i].classList.remove('show');boxes[i].textContent='';}}
+function loadImageFile(file,cb){var url=URL.createObjectURL(file);var img=new Image();
+img.onload=function(){clearUploadError();cb(img,url);};
+img.onerror=function(){URL.revokeObjectURL(url);
+showUploadError('⚠ This photo could not be opened. It may be an iPhone HEIC photo or a damaged file. Please try a JPG or PNG photo instead — on iPhone you can set Settings → Camera → Formats → Most Compatible so new photos save as JPG.');};
+img.src=url;}
+function makeSamplePhoto(n,cb){var hues=[['#7ec8e3','#fdf3d8','#3a7d44'],['#f6c177','#fde8e9','#7d3a5c'],['#a8d8b9','#eef7ee','#2f5d50']];
+var c=document.createElement('canvas');c.width=900;c.height=675;var x=c.getContext('2d');var p=hues[n%hues.length];
+var g=x.createLinearGradient(0,0,0,675);g.addColorStop(0,p[0]);g.addColorStop(.62,p[1]);g.addColorStop(.63,p[2]);g.addColorStop(1,p[2]);
+x.fillStyle=g;x.fillRect(0,0,900,675);
+x.fillStyle='#ffd93d';x.beginPath();x.arc(730,130,62,0,7);x.fill();
+x.fillStyle='rgba(255,255,255,.92)';[[180,110,58],[245,95,72],[315,112,50],[520,80,44],[575,70,54]].forEach(function(cl){x.beginPath();x.arc(cl[0],cl[1],cl[2],0,7);x.fill();});
+x.fillStyle='#5b8c5a';x.beginPath();x.moveTo(0,470);x.lineTo(260,300);x.lineTo(520,470);x.closePath();x.fill();
+x.fillStyle='#47704a';x.beginPath();x.moveTo(360,470);x.lineTo(640,320);x.lineTo(900,470);x.closePath();x.fill();
+x.fillStyle='#8a5a3b';x.fillRect(120,470,26,90);x.fillStyle='#2e6b34';x.beginPath();x.arc(133,440,62,0,7);x.fill();
+x.fillStyle='#fff8ec';x.fillRect(560,455,190,130);x.fillStyle='#b5452f';
+x.beginPath();x.moveTo(540,458);x.lineTo(655,385);x.lineTo(770,458);x.closePath();x.fill();
+x.fillStyle='#5b3a29';x.fillRect(632,505,48,80);x.fillStyle='#ffe9a8';x.fillRect(585,485,36,36);x.fillRect(695,485,36,36);
+x.fillStyle='rgba(15,42,74,.88)';x.fillRect(0,600,900,75);
+x.fillStyle='#fff';x.font='bold 34px Arial,sans-serif';x.textAlign='center';
+x.fillText('ToolNest Sample Photo '+(n+1),450,648);
+c.toBlob(function(b){if(!b){cb(null);return;}
+var f;try{f=new File([b],'sample-photo-'+(n+1)+'.jpg',{type:'image/jpeg'});}
+catch(e){f=b;f.name='sample-photo-'+(n+1)+'.jpg';}
+cb(f);},'image/jpeg',0.92);}
+function setupDrop(dropId,inputId,onFile){var drop=document.getElementById(dropId),input=document.getElementById(inputId);if(!drop||!input)return;
+/* No JS input.click(): the drop zone is a <label for=inputId>, so tapping it
+   opens the gallery natively — reliable in mobile WebViews that block
+   programmatic clicks on hidden file inputs. */
+input.addEventListener('change',function(){
+var files=Array.prototype.slice.call(input.files);
+input.value='';
+if(files.length){clearUploadError();onFile(files);}});
+['dragover','dragenter'].forEach(function(e){drop.addEventListener(e,function(ev){ev.preventDefault();drop.classList.add('over');});});
+['dragleave','drop'].forEach(function(e){drop.addEventListener(e,function(ev){ev.preventDefault();drop.classList.remove('over');});});
+drop.addEventListener('drop',function(ev){var files=Array.prototype.slice.call(ev.dataTransfer.files);
+if(files.length){clearUploadError();onFile(files);}});
+var sampleBtn=document.getElementById(inputId.replace(/fileInput$/,'sampleBtn'));
+if(sampleBtn){sampleBtn.addEventListener('click',function(){
+var count=input.multiple?3:1,out=[],done=0;
+for(var i=0;i<count;i++)(function(n){makeSamplePhoto(n,function(f){
+if(f)out[n]=f;done++;
+if(done===count){var files=out.filter(Boolean);
+if(files.length){clearUploadError();onFile(files);}}});})(i);});}}
+function baseName(name){return name.replace(/\.[^.]+$/,'')||'image';}
+function copyText(text,btn){function done(){if(btn){var o=btn.textContent;btn.textContent='Copied ✓';setTimeout(function(){btn.textContent=o;},1600);}}
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(done).catch(function(){fallback();});}else fallback();
+function fallback(){var t=document.createElement('textarea');t.value=text;document.body.appendChild(t);t.select();try{document.execCommand('copy');}catch(e){}t.remove();done();}}
+
+function rr(ctx,x,y,w,h,r){r=Math.min(r,w/2,h/2);ctx.beginPath();ctx.moveTo(x+r,y);
+ctx.arcTo(x+w,y,x+w,y+h,r);ctx.arcTo(x+w,y+h,x,y+h,r);ctx.arcTo(x,y+h,x,y,r);ctx.arcTo(x,y,x+w,y,r);ctx.closePath();}
+function drawCover(ctx,img,x,y,w,h){var s=Math.max(w/img.naturalWidth,h/img.naturalHeight);
+var dw=img.naturalWidth*s,dh=img.naturalHeight*s;ctx.drawImage(img,x+(w-dw)/2,y+(h-dh)/2,dw,dh);}
+function canvasDownload(canvas,name,type,q){canvas.toBlob(function(b){if(b)downloadBlob(b,name);},type||'image/png',q);}
+</script>
+<script>
+var curImg=null,curFile=null;
+setupDrop('drop','fileInput',function(files){curFile=files[0];
+loadImageFile(curFile,function(img,url){curImg=img;
+document.getElementById('preview').src=url;
+document.getElementById('controls').style.display='block';
+document.getElementById('fName').textContent=curFile.name;
+document.getElementById('fSize').textContent=fmtBytes(curFile.size);
+document.getElementById('fDims').textContent=img.naturalWidth+' × '+img.naturalHeight;
+document.getElementById('fType').textContent=(curFile.type||'image').replace('image/','').toUpperCase();});});
+document.getElementById('dlBtn').addEventListener('click',function(){
+if(!curImg)return;
+var c=document.createElement('canvas');
+c.width=curImg.naturalWidth;c.height=curImg.naturalHeight;
+var ctx=c.getContext('2d');
+var isPng=curFile.type==='image/png';
+if(!isPng){ctx.fillStyle='#ffffff';ctx.fillRect(0,0,c.width,c.height);}
+ctx.drawImage(curImg,0,0);
+canvasDownload(c,baseName(curFile.name)+'-cleaned'+(isPng?'.png':'.jpg'),
+isPng?'image/png':'image/jpeg',0.94);});
+</script>
+
+<footer class="site"><div class="foot">
+<div style="max-width:300px"><h4>ToolNest</h4><p style="font-size:.94rem">Free, fast online tools that run entirely in your browser. No sign-up, no uploads, no waiting.</p></div>
+<div><h4>Popular Tools</h4>
+<a href="passport-photo-maker.html">Passport Photo Maker</a>
+<a href="image-to-text-ocr.html">Image to Text (OCR)</a>
+<a href="cgpa-calculator.html">CGPA Calculator</a>
+<a href="urdu-keyboard.html">Urdu Keyboard</a>
+<a href="whatsapp-link-generator.html">WhatsApp Link Generator</a></div>
+<div><h4>Company</h4>
+<a href="about.html">About Us</a>
+<a href="blog.html">Blog &amp; Guides</a>
+<a href="contact.html">Contact</a>
+<a href="privacy-policy.html">Privacy Policy</a>
+<a href="terms.html">Terms of Use</a></div>
+</div>
+<div class="copy"><span>© 2026 ToolNest. All rights reserved.</span><span>Made by Zuni</span></div>
+</footer>
+</body>
+</html>

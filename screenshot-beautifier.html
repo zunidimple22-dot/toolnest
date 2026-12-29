@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Screenshot Beautifier | ToolNest</title>
+<meta name="description" content="Beautify screenshots free: add gradient backgrounds, padding, rounded corners and soft shadows for Instagram, X and LinkedIn posts. Private, in your browser.">
+<link rel="canonical" href="https://zunidimple22-dot.github.io/toolnest/screenshot-beautifier.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ToolNest">
+<meta property="og:title" content="Screenshot Beautifier | ToolNest">
+<meta property="og:description" content="Beautify screenshots free: add gradient backgrounds, padding, rounded corners and soft shadows for Instagram, X and LinkedIn posts. Private, in your browser.">
+<meta property="og:url" content="https://zunidimple22-dot.github.io/toolnest/screenshot-beautifier.html">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Screenshot Beautifier", "url": "https://zunidimple22-dot.github.io/toolnest/screenshot-beautifier.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (web browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Beautify screenshots free: add gradient backgrounds, padding, rounded corners and soft shadows for Instagram, X and LinkedIn posts. Private, in your browser."}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What padding looks best for social media?", "acceptedAnswer": {"@type": "Answer", "text": "Around 80\u2013120px gives a balanced frame on most screenshots. Very tall phone screenshots look best with slightly less padding so the text stays large and readable in the feed."}}, {"@type": "Question", "name": "Should I blur anything before posting a screenshot?", "acceptedAnswer": {"@type": "Answer", "text": "Yes \u2014 check for phone numbers, names, profile photos and notifications. Our Blur Photo Area tool can pixelate sensitive parts first, then you can beautify the cleaned screenshot here."}}, {"@type": "Question", "name": "Does the tool reduce my screenshot quality?", "acceptedAnswer": {"@type": "Answer", "text": "The screenshot itself is kept at up to 1400 pixels wide and exported as a lossless PNG, so text stays crisp. Only extremely large screenshots are scaled down slightly."}}]}]</script>
+</head>
+<body>
+<header class="site"><div class="nav">
+<a class="logo" href="index.html">Tool<span>Nest</span></a>
+<nav>
+<a href="index.html">Home</a>
+<a href="index.html#photo-studio">Photo Studio</a>
+<a href="index.html#documents-business">Documents &amp; Business</a>
+<a href="index.html#student-tools">Student Tools</a>
+<a href="blog.html">Blog</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav></div></header>
+<main class="wrap">
+<section class="panel">
+<span class="badge">Photo Studio</span>
+<h1>Screenshot Beautifier</h1>
+<p style="color:var(--muted)">Turn plain screenshots into polished social-media posts with backgrounds, padding and shadows.</p>
+<div class="drop-wrap">
+<label class="drop" id="drop" for="fileInput"><span class="big">📁</span><strong>Click to choose a screenshot</strong>
+<span class="drop-sub">or drag &amp; drop here — your file stays on your device</span>
+<span class="choose-btn">📷 Choose photo</span></label>
+<input type="file" class="file-input" id="fileInput" accept="image/*,.jpg,.jpeg,.png,.webp,.gif,.bmp,.heic,.heif">
+<div class="upload-error" id="uploadError" role="alert"></div>
+<p class="sample-row"><button type="button" class="sample-btn" id="sampleBtn">No photo handy? Try a sample photo</button></p>
+</div>
+<div id="controls" style="display:none">
+<label class="f">Background style</label>
+<div class="chiprow" id="bgRow"></div>
+<div class="row">
+<div><label class="f" for="pad">Padding: <span id="padVal">90</span>px</label>
+<input type="range" id="pad" min="20" max="220" value="90"></div>
+<div><label class="f" for="rad">Corner roundness: <span id="radVal">24</span>px</label>
+<input type="range" id="rad" min="0" max="60" value="24"></div>
+<div><label class="f" for="custom">Custom colour</label>
+<input type="color" id="custom" value="#0e7c86"></div>
+</div>
+<label class="check"><input type="checkbox" id="shadow" checked> Soft shadow under the screenshot</label>
+<canvas id="out" class="pad" style="cursor:default;margin-top:14px"></canvas>
+<div class="btn-row"><button class="btn" id="dlBtn">Download PNG</button></div>
+</div>
+<div class="privacy-note"><span>🔒</span><span><strong>Private by design:</strong> this tool runs 100% in your browser. Your files are never uploaded to any server and never leave your device.</span></div>
+</section>
+<div class="ad-slot">Advertisement</div>
+<section class="panel">
+<h2>About this tool</h2>
+<p>A raw screenshot looks unfinished when you post it: harsh edges, no breathing room, and it blends into the feed. Designers solve this by placing the screenshot on a coloured background with padding, rounded corners and a soft shadow — the style you see in app promotions and tutorial posts everywhere. This screenshot beautifier gives you that polished look in seconds, without opening Photoshop or Canva and without uploading your screenshot anywhere.</p>
+<p>Choose from eight gradient backgrounds — Ocean, Sunset, Grape, Mint and more — or pick your own brand colour. Sliders control how much padding surrounds the screenshot and how round its corners are, and the shadow can be switched off for a flat, minimal style. The result is perfect for sharing app reviews, chat highlights (after blurring private details), code snippets, results, and product features on Instagram, X, Facebook and LinkedIn. Your screenshot is processed entirely in your browser, so private chats and personal information never leave your device.</p>
+<h2>How to use</h2>
+<ol><li>Click the upload box and choose your screenshot.</li>
+<li>Pick a gradient background, or use the colour picker for a custom solid colour.</li>
+<li>Adjust padding and corner roundness; keep the shadow on for depth.</li>
+<li>Click “Download PNG” and post it anywhere.</li></ol>
+<h2>Features</h2>
+<ul><li>8 ready-made gradient backgrounds plus a custom colour picker</li>
+<li>Adjustable padding and rounded corners for a designer finish</li>
+<li>Soft drop shadow that makes the screenshot float</li>
+<li>High-quality PNG output, up to 1400px wide plus padding</li>
+<li>Private — screenshots are processed on your device only</li></ul>
+</section>
+<section class="panel faq">
+<h2>Frequently asked questions</h2>
+<details><summary>What padding looks best for social media?</summary><p>Around 80–120px gives a balanced frame on most screenshots. Very tall phone screenshots look best with slightly less padding so the text stays large and readable in the feed.</p></details>
+<details><summary>Should I blur anything before posting a screenshot?</summary><p>Yes — check for phone numbers, names, profile photos and notifications. Our Blur Photo Area tool can pixelate sensitive parts first, then you can beautify the cleaned screenshot here.</p></details>
+<details><summary>Does the tool reduce my screenshot quality?</summary><p>The screenshot itself is kept at up to 1400 pixels wide and exported as a lossless PNG, so text stays crisp. Only extremely large screenshots are scaled down slightly.</p></details>
+</section>
+<div class="ad-slot">Advertisement</div>
+</main>
+<script>
+function fmtBytes(b){if(!b&&b!==0)return'—';if(b<1024)return b+' B';if(b<1048576)return(b/1024).toFixed(1)+' KB';return(b/1048576).toFixed(2)+' MB';}
+function downloadBlob(blob,name){var url=URL.createObjectURL(blob);var a=document.createElement('a');a.href=url;a.download=name;a.rel='noopener';document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(url);a.remove();},60000);}
+function showUploadError(msg){var boxes=document.querySelectorAll('.upload-error'),target=null;
+for(var i=0;i<boxes.length;i++){var v=boxes[i].closest?boxes[i].closest('.view'):null;
+if(!v||v.style.display!=='none'){target=boxes[i];break;}}
+if(!target&&boxes.length)target=boxes[0];
+if(target){target.textContent=msg;target.classList.add('show');}
+else alert(msg);}
+function clearUploadError(){var boxes=document.querySelectorAll('.upload-error');
+for(var i=0;i<boxes.length;i++){boxes[i].classList.remove('show');boxes[i].textContent='';}}
+function loadImageFile(file,cb){var url=URL.createObjectURL(file);var img=new Image();
+img.onload=function(){clearUploadError();cb(img,url);};
+img.onerror=function(){URL.revokeObjectURL(url);
+showUploadError('⚠ This photo could not be opened. It may be an iPhone HEIC photo or a damaged file. Please try a JPG or PNG photo instead — on iPhone you can set Settings → Camera → Formats → Most Compatible so new photos save as JPG.');};
+img.src=url;}
+function makeSamplePhoto(n,cb){var hues=[['#7ec8e3','#fdf3d8','#3a7d44'],['#f6c177','#fde8e9','#7d3a5c'],['#a8d8b9','#eef7ee','#2f5d50']];
+var c=document.createElement('canvas');c.width=900;c.height=675;var x=c.getContext('2d');var p=hues[n%hues.length];
+var g=x.createLinearGradient(0,0,0,675);g.addColorStop(0,p[0]);g.addColorStop(.62,p[1]);g.addColorStop(.63,p[2]);g.addColorStop(1,p[2]);
+x.fillStyle=g;x.fillRect(0,0,900,675);
+x.fillStyle='#ffd93d';x.beginPath();x.arc(730,130,62,0,7);x.fill();
+x.fillStyle='rgba(255,255,255,.92)';[[180,110,58],[245,95,72],[315,112,50],[520,80,44],[575,70,54]].forEach(function(cl){x.beginPath();x.arc(cl[0],cl[1],cl[2],0,7);x.fill();});
+x.fillStyle='#5b8c5a';x.beginPath();x.moveTo(0,470);x.lineTo(260,300);x.lineTo(520,470);x.closePath();x.fill();
+x.fillStyle='#47704a';x.beginPath();x.moveTo(360,470);x.lineTo(640,320);x.lineTo(900,470);x.closePath();x.fill();
+x.fillStyle='#8a5a3b';x.fillRect(120,470,26,90);x.fillStyle='#2e6b34';x.beginPath();x.arc(133,440,62,0,7);x.fill();
+x.fillStyle='#fff8ec';x.fillRect(560,455,190,130);x.fillStyle='#b5452f';
+x.beginPath();x.moveTo(540,458);x.lineTo(655,385);x.lineTo(770,458);x.closePath();x.fill();
+x.fillStyle='#5b3a29';x.fillRect(632,505,48,80);x.fillStyle='#ffe9a8';x.fillRect(585,485,36,36);x.fillRect(695,485,36,36);
+x.fillStyle='rgba(15,42,74,.88)';x.fillRect(0,600,900,75);
+x.fillStyle='#fff';x.font='bold 34px Arial,sans-serif';x.textAlign='center';
+x.fillText('ToolNest Sample Photo '+(n+1),450,648);
+c.toBlob(function(b){if(!b){cb(null);return;}
+var f;try{f=new File([b],'sample-photo-'+(n+1)+'.jpg',{type:'image/jpeg'});}
+catch(e){f=b;f.name='sample-photo-'+(n+1)+'.jpg';}
+cb(f);},'image/jpeg',0.92);}
+function setupDrop(dropId,inputId,onFile){var drop=document.getElementById(dropId),input=document.getElementById(inputId);if(!drop||!input)return;
+/* No JS input.click(): the drop zone is a <label for=inputId>, so tapping it
+   opens the gallery natively — reliable in mobile WebViews that block
+   programmatic clicks on hidden file inputs. */
+input.addEventListener('change',function(){
+var files=Array.prototype.slice.call(input.files);
+input.value='';
+if(files.length){clearUploadError();onFile(files);}});
+['dragover','dragenter'].forEach(function(e){drop.addEventListener(e,function(ev){ev.preventDefault();drop.classList.add('over');});});
+['dragleave','drop'].forEach(function(e){drop.addEventListener(e,function(ev){ev.preventDefault();drop.classList.remove('over');});});
+drop.addEventListener('drop',function(ev){var files=Array.prototype.slice.call(ev.dataTransfer.files);
+if(files.length){clearUploadError();onFile(files);}});
+var sampleBtn=document.getElementById(inputId.replace(/fileInput$/,'sampleBtn'));
+if(sampleBtn){sampleBtn.addEventListener('click',function(){
+var count=input.multiple?3:1,out=[],done=0;
+for(var i=0;i<count;i++)(function(n){makeSamplePhoto(n,function(f){
+if(f)out[n]=f;done++;
+if(done===count){var files=out.filter(Boolean);
+if(files.length){clearUploadError();onFile(files);}}});})(i);});}}
+function baseName(name){return name.replace(/\.[^.]+$/,'')||'image';}
+function copyText(text,btn){function done(){if(btn){var o=btn.textContent;btn.textContent='Copied ✓';setTimeout(function(){btn.textContent=o;},1600);}}
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(done).catch(function(){fallback();});}else fallback();
+function fallback(){var t=document.createElement('textarea');t.value=text;document.body.appendChild(t);t.select();try{document.execCommand('copy');}catch(e){}t.remove();done();}}
+
+function rr(ctx,x,y,w,h,r){r=Math.min(r,w/2,h/2);ctx.beginPath();ctx.moveTo(x+r,y);
+ctx.arcTo(x+w,y,x+w,y+h,r);ctx.arcTo(x+w,y+h,x,y+h,r);ctx.arcTo(x,y+h,x,y,r);ctx.arcTo(x,y,x+w,y,r);ctx.closePath();}
+function drawCover(ctx,img,x,y,w,h){var s=Math.max(w/img.naturalWidth,h/img.naturalHeight);
+var dw=img.naturalWidth*s,dh=img.naturalHeight*s;ctx.drawImage(img,x+(w-dw)/2,y+(h-dh)/2,dw,dh);}
+function canvasDownload(canvas,name,type,q){canvas.toBlob(function(b){if(b)downloadBlob(b,name);},type||'image/png',q);}
+</script>
+<script>
+var PRESETS=[
+{name:'Ocean',colors:['#0f2a4a','#0e7c86']},
+{name:'Sunset',colors:['#ff7e5f','#feb47b']},
+{name:'Grape',colors:['#654ea3','#eaafc8']},
+{name:'Mint',colors:['#11998e','#38ef7d']},
+{name:'Rose',colors:['#ee9ca7','#ffdde1']},
+{name:'Midnight',colors:['#232526','#414345']},
+{name:'Sky',colors:['#56ccf2','#2f80ed']},
+{name:'Peach',colors:['#ffecd2','#fcb69f']}];
+var curImg=null,presetIdx=0,useCustom=false;
+var bgRow=document.getElementById('bgRow');
+PRESETS.forEach(function(p,i){var b=document.createElement('button');b.className='chip';
+b.textContent=p.name;b.addEventListener('click',function(){presetIdx=i;useCustom=false;render();});
+bgRow.appendChild(b);});
+setupDrop('drop','fileInput',function(files){loadImageFile(files[0],function(img){
+curImg=img;document.getElementById('controls').style.display='block';render();});});
+['pad','rad','shadow'].forEach(function(id){document.getElementById(id).addEventListener('input',render);});
+document.getElementById('custom').addEventListener('input',function(){useCustom=true;render();});
+function render(){if(!curImg)return;
+Array.prototype.forEach.call(bgRow.children,function(b,i){
+b.classList.toggle('on',!useCustom&&i===presetIdx);});
+var pad=+document.getElementById('pad').value,rad=+document.getElementById('rad').value;
+document.getElementById('padVal').textContent=pad;
+document.getElementById('radVal').textContent=rad;
+var scale=Math.min(1,1400/curImg.naturalWidth);
+var iw=Math.round(curImg.naturalWidth*scale),ih=Math.round(curImg.naturalHeight*scale);
+var c=document.getElementById('out');c.width=iw+pad*2;c.height=ih+pad*2;
+var ctx=c.getContext('2d');
+if(useCustom){ctx.fillStyle=document.getElementById('custom').value;}
+else{var g=ctx.createLinearGradient(0,0,c.width,c.height);
+g.addColorStop(0,PRESETS[presetIdx].colors[0]);g.addColorStop(1,PRESETS[presetIdx].colors[1]);
+ctx.fillStyle=g;}
+ctx.fillRect(0,0,c.width,c.height);
+ctx.save();
+if(document.getElementById('shadow').checked){
+ctx.shadowColor='rgba(0,0,0,0.35)';ctx.shadowBlur=45;ctx.shadowOffsetY=18;}
+rr(ctx,pad,pad,iw,ih,rad);ctx.fillStyle='#ffffff';ctx.fill();
+ctx.restore();
+ctx.save();rr(ctx,pad,pad,iw,ih,rad);ctx.clip();
+ctx.drawImage(curImg,pad,pad,iw,ih);ctx.restore();}
+document.getElementById('dlBtn').addEventListener('click',function(){
+canvasDownload(document.getElementById('out'),'beautiful-screenshot.png');});
+</script>
+
+<footer class="site"><div class="foot">
+<div style="max-width:300px"><h4>ToolNest</h4><p style="font-size:.94rem">Free, fast online tools that run entirely in your browser. No sign-up, no uploads, no waiting.</p></div>
+<div><h4>Popular Tools</h4>
+<a href="passport-photo-maker.html">Passport Photo Maker</a>
+<a href="image-to-text-ocr.html">Image to Text (OCR)</a>
+<a href="cgpa-calculator.html">CGPA Calculator</a>
+<a href="urdu-keyboard.html">Urdu Keyboard</a>
+<a href="whatsapp-link-generator.html">WhatsApp Link Generator</a></div>
+<div><h4>Company</h4>
+<a href="about.html">About Us</a>
+<a href="blog.html">Blog &amp; Guides</a>
+<a href="contact.html">Contact</a>
+<a href="privacy-policy.html">Privacy Policy</a>
+<a href="terms.html">Terms of Use</a></div>
+</div>
+<div class="copy"><span>© 2026 ToolNest. All rights reserved.</span><span>Made by Zuni</span></div>
+</footer>
+</body>
+</html>

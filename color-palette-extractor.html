@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Color Palette Extractor | ToolNest</title>
+<meta name="description" content="Extract a colour palette from any image free: get 6 dominant colours with HEX/RGB codes, click to copy, download the palette as an image. Private, in your browser.">
+<link rel="canonical" href="https://zunidimple22-dot.github.io/toolnest/color-palette-extractor.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ToolNest">
+<meta property="og:title" content="Color Palette Extractor | ToolNest">
+<meta property="og:description" content="Extract a colour palette from any image free: get 6 dominant colours with HEX/RGB codes, click to copy, download the palette as an image. Private, in your browser.">
+<meta property="og:url" content="https://zunidimple22-dot.github.io/toolnest/color-palette-extractor.html">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Color Palette Extractor", "url": "https://zunidimple22-dot.github.io/toolnest/color-palette-extractor.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (web browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Extract a colour palette from any image free: get 6 dominant colours with HEX/RGB codes, click to copy, download the palette as an image. Private, in your browser."}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How does the extractor choose the colours?", "acceptedAnswer": {"@type": "Answer", "text": "It samples thousands of pixels, groups similar shades together, and ranks the groups by how much of the image they cover. A distance filter then removes colours that are too similar, leaving six distinct dominant colours."}}, {"@type": "Question", "name": "Can I use the palette for my website or brand?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Copy the HEX codes into your site builder, Canva or design app. A good rule is to use the darkest colour for text, the lightest for backgrounds, and one vivid colour as your accent."}}, {"@type": "Question", "name": "Why do the colours look slightly different from my photo?", "acceptedAnswer": {"@type": "Answer", "text": "Each swatch is the average of a whole family of similar pixels, so it represents the overall tone rather than one exact pixel. This actually makes the palette more useful for design, because the colours are balanced."}}]}]</script>
+</head>
+<body>
+<header class="site"><div class="nav">
+<a class="logo" href="index.html">Tool<span>Nest</span></a>
+<nav>
+<a href="index.html">Home</a>
+<a href="index.html#photo-studio">Photo Studio</a>
+<a href="index.html#documents-business">Documents &amp; Business</a>
+<a href="index.html#student-tools">Student Tools</a>
+<a href="blog.html">Blog</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav></div></header>
+<main class="wrap">
+<section class="panel">
+<span class="badge">Photo Studio</span>
+<h1>Color Palette Extractor</h1>
+<p style="color:var(--muted)">Pull the 6 dominant colours out of any photo — with HEX and RGB codes ready to copy.</p>
+<div class="drop-wrap">
+<label class="drop" id="drop" for="fileInput"><span class="big">📁</span><strong>Click to choose an image</strong>
+<span class="drop-sub">or drag &amp; drop here — your file stays on your device</span>
+<span class="choose-btn">📷 Choose photo</span></label>
+<input type="file" class="file-input" id="fileInput" accept="image/*,.jpg,.jpeg,.png,.webp,.gif,.bmp,.heic,.heif">
+<div class="upload-error" id="uploadError" role="alert"></div>
+<p class="sample-row"><button type="button" class="sample-btn" id="sampleBtn">No photo handy? Try a sample photo</button></p>
+</div>
+<div id="controls" style="display:none">
+<img id="preview" class="preview-img" alt="Your image">
+<div class="swatches" id="swatches"></div>
+<p class="small" style="margin-top:10px">Tap any colour card to copy its HEX code.</p>
+<div class="btn-row"><button class="btn" id="dlPalette">Download palette image</button></div>
+</div>
+<div class="privacy-note"><span>🔒</span><span><strong>Private by design:</strong> this tool runs 100% in your browser. Your files are never uploaded to any server and never leave your device.</span></div>
+</section>
+<div class="ad-slot">Advertisement</div>
+<section class="panel">
+<h2>About this tool</h2>
+<p>Great design starts with colours that already work together — and the easiest place to find them is inside a photo you love. A sunset, a wedding outfit, a café interior or your own product photo already contains a harmonious palette; this tool extracts it for you. Upload any image and it instantly finds the six dominant colours, showing each one as a swatch with its HEX code for websites and its RGB values for design apps.</p>
+<p>Tap any colour card to copy the HEX code straight into Canva, Photoshop, Figma or your website&#x27;s CSS, or download the whole palette as a clean image strip to share with a client or save for later. Designers use it to match a brand to a hero photo, students use it for presentation themes, and shop owners use it to pick packaging and post colours that match their products. The analysis runs locally in your browser — your image is never uploaded — and the smart filtering removes near-duplicate shades so you get six genuinely different, usable colours instead of six versions of the same beige.</p>
+<h2>How to use</h2>
+<ol><li>Click the upload box and choose any photo or design image.</li>
+<li>The six dominant colours appear as cards with HEX and RGB codes.</li>
+<li>Tap a card to copy its HEX code, or download the full palette as an image.</li></ol>
+<h2>Features</h2>
+<ul><li>6 dominant colours extracted instantly from any image</li>
+<li>HEX and RGB codes on every swatch, tap to copy</li>
+<li>Near-duplicate shades filtered out for a usable palette</li>
+<li>Downloadable palette strip image for sharing or saving</li>
+<li>Private — the image is analysed on your device only</li></ul>
+</section>
+<section class="panel faq">
+<h2>Frequently asked questions</h2>
+<details><summary>How does the extractor choose the colours?</summary><p>It samples thousands of pixels, groups similar shades together, and ranks the groups by how much of the image they cover. A distance filter then removes colours that are too similar, leaving six distinct dominant colours.</p></details>
+<details><summary>Can I use the palette for my website or brand?</summary><p>Yes. Copy the HEX codes into your site builder, Canva or design app. A good rule is to use the darkest colour for text, the lightest for backgrounds, and one vivid colour as your accent.</p></details>
+<details><summary>Why do the colours look slightly different from my photo?</summary><p>Each swatch is the average of a whole family of similar pixels, so it represents the overall tone rather than one exact pixel. This actually makes the palette more useful for design, because the colours are balanced.</p></details>
+</section>
+<div class="ad-slot">Advertisement</div>
+</main>
+<script>
+function fmtBytes(b){if(!b&&b!==0)return'—';if(b<1024)return b+' B';if(b<1048576)return(b/1024).toFixed(1)+' KB';return(b/1048576).toFixed(2)+' MB';}
+function downloadBlob(blob,name){var url=URL.createObjectURL(blob);var a=document.createElement('a');a.href=url;a.download=name;a.rel='noopener';document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(url);a.remove();},60000);}
+function showUploadError(msg){var boxes=document.querySelectorAll('.upload-error'),target=null;
+for(var i=0;i<boxes.length;i++){var v=boxes[i].closest?boxes[i].closest('.view'):null;
+if(!v||v.style.display!=='none'){target=boxes[i];break;}}
+if(!target&&boxes.length)target=boxes[0];
+if(target){target.textContent=msg;target.classList.add('show');}
+else alert(msg);}
+function clearUploadError(){var boxes=document.querySelectorAll('.upload-error');
+for(var i=0;i<boxes.length;i++){boxes[i].classList.remove('show');boxes[i].textContent='';}}
+function loadImageFile(file,cb){var url=URL.createObjectURL(file);var img=new Image();
+img.onload=function(){clearUploadError();cb(img,url);};
+img.onerror=function(){URL.revokeObjectURL(url);
+showUploadError('⚠ This photo could not be opened. It may be an iPhone HEIC photo or a damaged file. Please try a JPG or PNG photo instead — on iPhone you can set Settings → Camera → Formats → Most Compatible so new photos save as JPG.');};
+img.src=url;}
+function makeSamplePhoto(n,cb){var hues=[['#7ec8e3','#fdf3d8','#3a7d44'],['#f6c177','#fde8e9','#7d3a5c'],['#a8d8b9','#eef7ee','#2f5d50']];
+var c=document.createElement('canvas');c.width=900;c.height=675;var x=c.getContext('2d');var p=hues[n%hues.length];
+var g=x.createLinearGradient(0,0,0,675);g.addColorStop(0,p[0]);g.addColorStop(.62,p[1]);g.addColorStop(.63,p[2]);g.addColorStop(1,p[2]);
+x.fillStyle=g;x.fillRect(0,0,900,675);
+x.fillStyle='#ffd93d';x.beginPath();x.arc(730,130,62,0,7);x.fill();
+x.fillStyle='rgba(255,255,255,.92)';[[180,110,58],[245,95,72],[315,112,50],[520,80,44],[575,70,54]].forEach(function(cl){x.beginPath();x.arc(cl[0],cl[1],cl[2],0,7);x.fill();});
+x.fillStyle='#5b8c5a';x.beginPath();x.moveTo(0,470);x.lineTo(260,300);x.lineTo(520,470);x.closePath();x.fill();
+x.fillStyle='#47704a';x.beginPath();x.moveTo(360,470);x.lineTo(640,320);x.lineTo(900,470);x.closePath();x.fill();
+x.fillStyle='#8a5a3b';x.fillRect(120,470,26,90);x.fillStyle='#2e6b34';x.beginPath();x.arc(133,440,62,0,7);x.fill();
+x.fillStyle='#fff8ec';x.fillRect(560,455,190,130);x.fillStyle='#b5452f';
+x.beginPath();x.moveTo(540,458);x.lineTo(655,385);x.lineTo(770,458);x.closePath();x.fill();
+x.fillStyle='#5b3a29';x.fillRect(632,505,48,80);x.fillStyle='#ffe9a8';x.fillRect(585,485,36,36);x.fillRect(695,485,36,36);
+x.fillStyle='rgba(15,42,74,.88)';x.fillRect(0,600,900,75);
+x.fillStyle='#fff';x.font='bold 34px Arial,sans-serif';x.textAlign='center';
+x.fillText('ToolNest Sample Photo '+(n+1),450,648);
+c.toBlob(function(b){if(!b){cb(null);return;}
+var f;try{f=new File([b],'sample-photo-'+(n+1)+'.jpg',{type:'image/jpeg'});}
+catch(e){f=b;f.name='sample-photo-'+(n+1)+'.jpg';}
+cb(f);},'image/jpeg',0.92);}
+function setupDrop(dropId,inputId,onFile){var drop=document.getElementById(dropId),input=document.getElementById(inputId);if(!drop||!input)return;
+/* No JS input.click(): the drop zone is a <label for=inputId>, so tapping it
+   opens the gallery natively — reliable in mobile WebViews that block
+   programmatic clicks on hidden file inputs. */
+input.addEventListener('change',function(){
+var files=Array.prototype.slice.call(input.files);
+input.value='';
+if(files.length){clearUploadError();onFile(files);}});
+['dragover','dragenter'].forEach(function(e){drop.addEventListener(e,function(ev){ev.preventDefault();drop.classList.add('over');});});
+['dragleave','drop'].forEach(function(e){drop.addEventListener(e,function(ev){ev.preventDefault();drop.classList.remove('over');});});
+drop.addEventListener('drop',function(ev){var files=Array.prototype.slice.call(ev.dataTransfer.files);
+if(files.length){clearUploadError();onFile(files);}});
+var sampleBtn=document.getElementById(inputId.replace(/fileInput$/,'sampleBtn'));
+if(sampleBtn){sampleBtn.addEventListener('click',function(){
+var count=input.multiple?3:1,out=[],done=0;
+for(var i=0;i<count;i++)(function(n){makeSamplePhoto(n,function(f){
+if(f)out[n]=f;done++;
+if(done===count){var files=out.filter(Boolean);
+if(files.length){clearUploadError();onFile(files);}}});})(i);});}}
+function baseName(name){return name.replace(/\.[^.]+$/,'')||'image';}
+function copyText(text,btn){function done(){if(btn){var o=btn.textContent;btn.textContent='Copied ✓';setTimeout(function(){btn.textContent=o;},1600);}}
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(done).catch(function(){fallback();});}else fallback();
+function fallback(){var t=document.createElement('textarea');t.value=text;document.body.appendChild(t);t.select();try{document.execCommand('copy');}catch(e){}t.remove();done();}}
+
+function rr(ctx,x,y,w,h,r){r=Math.min(r,w/2,h/2);ctx.beginPath();ctx.moveTo(x+r,y);
+ctx.arcTo(x+w,y,x+w,y+h,r);ctx.arcTo(x+w,y+h,x,y+h,r);ctx.arcTo(x,y+h,x,y,r);ctx.arcTo(x,y,x+w,y,r);ctx.closePath();}
+function drawCover(ctx,img,x,y,w,h){var s=Math.max(w/img.naturalWidth,h/img.naturalHeight);
+var dw=img.naturalWidth*s,dh=img.naturalHeight*s;ctx.drawImage(img,x+(w-dw)/2,y+(h-dh)/2,dw,dh);}
+function canvasDownload(canvas,name,type,q){canvas.toBlob(function(b){if(b)downloadBlob(b,name);},type||'image/png',q);}
+</script>
+<script>
+var palette=[];
+function extractPalette(data,count){
+var buckets={};
+for(var i=0;i<data.length;i+=16){
+var r=data[i],g=data[i+1],b=data[i+2],a=data[i+3];
+if(a<200)continue;
+var key=((r>>4)<<8)|((g>>4)<<4)|(b>>4);
+if(!buckets[key])buckets[key]={n:0,r:0,g:0,b:0};
+var bk=buckets[key];bk.n++;bk.r+=r;bk.g+=g;bk.b+=b;}
+var list=Object.keys(buckets).map(function(k){var bk=buckets[k];
+return{n:bk.n,r:Math.round(bk.r/bk.n),g:Math.round(bk.g/bk.n),b:Math.round(bk.b/bk.n)};});
+list.sort(function(x,y){return y.n-x.n;});
+var picked=[];
+for(var j=0;j<list.length&&picked.length<count;j++){var c=list[j],far=true;
+for(var m=0;m<picked.length;m++){var p=picked[m];
+var d=Math.abs(c.r-p.r)+Math.abs(c.g-p.g)+Math.abs(c.b-p.b);
+if(d<70){far=false;break;}}
+if(far)picked.push(c);}
+for(var k2=0;k2<list.length&&picked.length<count;k2++){
+if(picked.indexOf(list[k2])<0)picked.push(list[k2]);}
+return picked;}
+function toHex(c){function h(v){return v.toString(16).padStart(2,'0');}
+return ('#'+h(c.r)+h(c.g)+h(c.b)).toUpperCase();}
+setupDrop('drop','fileInput',function(files){loadImageFile(files[0],function(img,url){
+document.getElementById('preview').src=url;
+document.getElementById('controls').style.display='block';
+var c=document.createElement('canvas');
+var s=Math.min(1,160/Math.max(img.naturalWidth,img.naturalHeight));
+c.width=Math.max(1,Math.round(img.naturalWidth*s));
+c.height=Math.max(1,Math.round(img.naturalHeight*s));
+var ctx=c.getContext('2d');ctx.drawImage(img,0,0,c.width,c.height);
+var data=ctx.getImageData(0,0,c.width,c.height).data;
+palette=extractPalette(data,6);
+var wrap=document.getElementById('swatches');wrap.innerHTML='';
+palette.forEach(function(col){var hex=toHex(col);
+var d=document.createElement('div');d.className='swatch';
+d.innerHTML='<div class="fill" style="background:'+hex+'"></div>'+
+'<div class="code">'+hex+'</div>'+
+'<div class="rgb">rgb('+col.r+', '+col.g+', '+col.b+')</div>';
+d.addEventListener('click',function(){copyText(hex,null);
+d.querySelector('.code').textContent='Copied ✓';
+setTimeout(function(){d.querySelector('.code').textContent=hex;},1300);});
+wrap.appendChild(d);});});});
+document.getElementById('dlPalette').addEventListener('click',function(){
+if(!palette.length)return;
+var c=document.createElement('canvas');c.width=1200;c.height=420;
+var ctx=c.getContext('2d');var w=c.width/palette.length;
+palette.forEach(function(col,i){var hex=toHex(col);
+ctx.fillStyle=hex;ctx.fillRect(i*w,0,w,300);
+ctx.fillStyle='#ffffff';ctx.fillRect(i*w,300,w,120);
+ctx.fillStyle='#1c2b3a';ctx.font='bold 30px monospace';ctx.textAlign='center';
+ctx.fillText(hex,i*w+w/2,355);
+ctx.font='22px monospace';ctx.fillStyle='#5b6b7c';
+ctx.fillText(col.r+','+col.g+','+col.b,i*w+w/2,392);});
+canvasDownload(c,'color-palette.png');});
+</script>
+
+<footer class="site"><div class="foot">
+<div style="max-width:300px"><h4>ToolNest</h4><p style="font-size:.94rem">Free, fast online tools that run entirely in your browser. No sign-up, no uploads, no waiting.</p></div>
+<div><h4>Popular Tools</h4>
+<a href="passport-photo-maker.html">Passport Photo Maker</a>
+<a href="image-to-text-ocr.html">Image to Text (OCR)</a>
+<a href="cgpa-calculator.html">CGPA Calculator</a>
+<a href="urdu-keyboard.html">Urdu Keyboard</a>
+<a href="whatsapp-link-generator.html">WhatsApp Link Generator</a></div>
+<div><h4>Company</h4>
+<a href="about.html">About Us</a>
+<a href="blog.html">Blog &amp; Guides</a>
+<a href="contact.html">Contact</a>
+<a href="privacy-policy.html">Privacy Policy</a>
+<a href="terms.html">Terms of Use</a></div>
+</div>
+<div class="copy"><span>© 2026 ToolNest. All rights reserved.</span><span>Made by Zuni</span></div>
+</footer>
+</body>
+</html>

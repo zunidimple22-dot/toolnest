@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Invoice Generator | ToolNest</title>
+<meta name="description" content="Free invoice generator for small businesses and freelancers: add items, tax and discount, see a live preview, print or save as PDF. PKR, USD and more. Private, in your browser.">
+<link rel="canonical" href="https://zunidimple22-dot.github.io/toolnest/invoice-generator.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ToolNest">
+<meta property="og:title" content="Invoice Generator | ToolNest">
+<meta property="og:description" content="Free invoice generator for small businesses and freelancers: add items, tax and discount, see a live preview, print or save as PDF. PKR, USD and more. Private, in your browser.">
+<meta property="og:url" content="https://zunidimple22-dot.github.io/toolnest/invoice-generator.html">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Invoice Generator", "url": "https://zunidimple22-dot.github.io/toolnest/invoice-generator.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (web browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Free invoice generator for small businesses and freelancers: add items, tax and discount, see a live preview, print or save as PDF. PKR, USD and more. Private, in your browser."}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I save the invoice as a PDF?", "acceptedAnswer": {"@type": "Answer", "text": "Click \u201cPrint / Save as PDF\u201d, then in the print window change the destination/printer to \u201cSave as PDF\u201d. You will get a clean PDF file with only the invoice \u2014 perfect for WhatsApp or email."}}, {"@type": "Question", "name": "What should a good invoice include?", "acceptedAnswer": {"@type": "Answer", "text": "Your business name and contact, a unique invoice number, the date, the client's name, itemised work with rates, the total due, and payment terms (for example \u201cPayment due within 7 days\u201d plus your bank or mobile-wallet details in the notes)."}}, {"@type": "Question", "name": "Is my client information stored anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. Everything you type stays in your browser tab and disappears when you close it. Nothing is uploaded, saved on a server, or shared \u2014 important when invoices contain client names and amounts."}}]}]</script>
+</head>
+<body>
+<header class="site"><div class="nav">
+<a class="logo" href="index.html">Tool<span>Nest</span></a>
+<nav>
+<a href="index.html">Home</a>
+<a href="index.html#photo-studio">Photo Studio</a>
+<a href="index.html#documents-business">Documents &amp; Business</a>
+<a href="index.html#student-tools">Student Tools</a>
+<a href="blog.html">Blog</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav></div></header>
+<main class="wrap">
+<section class="panel">
+<span class="badge">Documents &amp; Business</span>
+<h1>Invoice Generator</h1>
+<p style="color:var(--muted)">Create a professional invoice in minutes — live preview, auto totals, print or save as PDF.</p>
+
+<div class="row">
+<div><label class="f" for="bizName">Your business / your name</label>
+<input type="text" id="bizName" placeholder="e.g. Zuni Design Studio"></div>
+<div><label class="f" for="bizDetail">Your contact (phone / email / address)</label>
+<input type="text" id="bizDetail" placeholder="e.g. 03xx-xxxxxxx · Lahore"></div>
+</div>
+<div class="row">
+<div><label class="f" for="clientName">Bill to (client name)</label>
+<input type="text" id="clientName" placeholder="Client name"></div>
+<div><label class="f" for="invNo">Invoice number</label>
+<input type="text" id="invNo" value="INV-001"></div>
+<div><label class="f" for="invDate">Date</label>
+<input type="date" id="invDate"></div>
+<div><label class="f" for="currency">Currency</label>
+<select id="currency"><option value="PKR" selected>PKR (Rs)</option>
+<option value="USD">USD ($)</option><option value="EUR">EUR (€)</option>
+<option value="GBP">GBP (£)</option><option value="AED">AED</option>
+<option value="INR">INR (₹)</option></select></div>
+</div>
+<label class="f">Items</label>
+<table class="tbl" id="itemsTable">
+<thead><tr><th style="width:46%">Description</th><th>Qty</th><th>Rate</th><th>Amount</th><th></th></tr></thead>
+<tbody id="itemsBody"></tbody>
+</table>
+<button class="btn secondary" id="addItem">+ Add item</button>
+<div class="row">
+<div><label class="f" for="taxPct">Tax %</label>
+<input type="number" id="taxPct" value="0" min="0" step="0.1"></div>
+<div><label class="f" for="discount">Discount (amount)</label>
+<input type="number" id="discount" value="0" min="0" step="0.01"></div>
+<div><label class="f" for="notes">Notes (payment terms etc.)</label>
+<input type="text" id="notes" placeholder="e.g. Payment due within 7 days"></div>
+</div>
+<div class="invoice-preview" id="preview"></div>
+<div class="btn-row">
+<button class="btn" id="printBtn">Print / Save as PDF</button>
+</div>
+<p class="small" style="margin-top:10px">In the print window, choose “Save as PDF” as the destination to get a PDF file you can WhatsApp or email to your client.</p>
+
+<div class="privacy-note"><span>🔒</span><span><strong>Private by design:</strong> this tool runs 100% in your browser. Your files are never uploaded to any server and never leave your device.</span></div>
+</section>
+<div class="ad-slot">Advertisement</div>
+<section class="panel">
+<h2>About this tool</h2>
+<p>Freelancers, home businesses, tutors, designers and small shops all face the same moment: the work is done, and now you need to ask for payment professionally. A screenshot of a calculator or a plain text message does not build trust — a clean invoice does. This generator builds one in minutes: your business name, the client, itemised work with quantities and rates, tax and discount if needed, and a live preview that updates as you type.</p>
+<p>Totals are calculated automatically, so arithmetic mistakes never embarrass you in front of a client. Choose your currency — PKR for local work, USD, EUR, GBP, AED or INR for international clients — add payment terms in the notes, then print it or save it as a PDF to send on WhatsApp or email. There is no account, no subscription and no limit on invoices, unlike the “free” invoice sites that lock your second invoice behind a paywall. Your business and client details stay in your browser and are never uploaded or stored.</p>
+<h2>How to use</h2>
+<ol><li>Enter your business name and contact, then the client&#x27;s name.</li>
+<li>Add each item or service with quantity and rate — totals calculate automatically.</li>
+<li>Set tax percentage and discount if they apply, and add payment terms in notes.</li>
+<li>Check the live preview, then Print / Save as PDF and send it to your client.</li></ol>
+<h2>Features</h2>
+<ul><li>Live invoice preview that updates as you type</li>
+<li>Unlimited items with automatic subtotal, tax, discount and total</li>
+<li>PKR, USD, EUR, GBP, AED and INR currency options</li>
+<li>Print or save as a clean PDF for WhatsApp and email</li>
+<li>No sign-up, no limits — your business data stays on your device</li></ul>
+</section>
+<section class="panel faq">
+<h2>Frequently asked questions</h2>
+<details><summary>How do I save the invoice as a PDF?</summary><p>Click “Print / Save as PDF”, then in the print window change the destination/printer to “Save as PDF”. You will get a clean PDF file with only the invoice — perfect for WhatsApp or email.</p></details>
+<details><summary>What should a good invoice include?</summary><p>Your business name and contact, a unique invoice number, the date, the client&#x27;s name, itemised work with rates, the total due, and payment terms (for example “Payment due within 7 days” plus your bank or mobile-wallet details in the notes).</p></details>
+<details><summary>Is my client information stored anywhere?</summary><p>No. Everything you type stays in your browser tab and disappears when you close it. Nothing is uploaded, saved on a server, or shared — important when invoices contain client names and amounts.</p></details>
+</section>
+<div class="ad-slot">Advertisement</div>
+</main>
+<script>
+function fmtBytes(b){if(!b&&b!==0)return'—';if(b<1024)return b+' B';if(b<1048576)return(b/1024).toFixed(1)+' KB';return(b/1048576).toFixed(2)+' MB';}
+function downloadBlob(blob,name){var url=URL.createObjectURL(blob);var a=document.createElement('a');a.href=url;a.download=name;a.rel='noopener';document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(url);a.remove();},60000);}
+function showUploadError(msg){var boxes=document.querySelectorAll('.upload-error'),target=null;
+for(var i=0;i<boxes.length;i++){var v=boxes[i].closest?boxes[i].closest('.view'):null;
+if(!v||v.style.display!=='none'){target=boxes[i];break;}}
+if(!target&&boxes.length)target=boxes[0];
+if(target){target.textContent=msg;target.classList.add('show');}
+else alert(msg);}
+function clearUploadError(){var boxes=document.querySelectorAll('.upload-error');
+for(var i=0;i<boxes.length;i++){boxes[i].classList.remove('show');boxes[i].textContent='';}}
+function loadImageFile(file,cb){var url=URL.createObjectURL(file);var img=new Image();
+img.onload=function(){clearUploadError();cb(img,url);};
+img.onerror=function(){URL.revokeObjectURL(url);
+showUploadError('⚠ This photo could not be opened. It may be an iPhone HEIC photo or a damaged file. Please try a JPG or PNG photo instead — on iPhone you can set Settings → Camera → Formats → Most Compatible so new photos save as JPG.');};
+img.src=url;}
+function makeSamplePhoto(n,cb){var hues=[['#7ec8e3','#fdf3d8','#3a7d44'],['#f6c177','#fde8e9','#7d3a5c'],['#a8d8b9','#eef7ee','#2f5d50']];
+var c=document.createElement('canvas');c.width=900;c.height=675;var x=c.getContext('2d');var p=hues[n%hues.length];
+var g=x.createLinearGradient(0,0,0,675);g.addColorStop(0,p[0]);g.addColorStop(.62,p[1]);g.addColorStop(.63,p[2]);g.addColorStop(1,p[2]);
+x.fillStyle=g;x.fillRect(0,0,900,675);
+x.fillStyle='#ffd93d';x.beginPath();x.arc(730,130,62,0,7);x.fill();
+x.fillStyle='rgba(255,255,255,.92)';[[180,110,58],[245,95,72],[315,112,50],[520,80,44],[575,70,54]].forEach(function(cl){x.beginPath();x.arc(cl[0],cl[1],cl[2],0,7);x.fill();});
+x.fillStyle='#5b8c5a';x.beginPath();x.moveTo(0,470);x.lineTo(260,300);x.lineTo(520,470);x.closePath();x.fill();
+x.fillStyle='#47704a';x.beginPath();x.moveTo(360,470);x.lineTo(640,320);x.lineTo(900,470);x.closePath();x.fill();
+x.fillStyle='#8a5a3b';x.fillRect(120,470,26,90);x.fillStyle='#2e6b34';x.beginPath();x.arc(133,440,62,0,7);x.fill();
+x.fillStyle='#fff8ec';x.fillRect(560,455,190,130);x.fillStyle='#b5452f';
+x.beginPath();x.moveTo(540,458);x.lineTo(655,385);x.lineTo(770,458);x.closePath();x.fill();
+x.fillStyle='#5b3a29';x.fillRect(632,505,48,80);x.fillStyle='#ffe9a8';x.fillRect(585,485,36,36);x.fillRect(695,485,36,36);
+x.fillStyle='rgba(15,42,74,.88)';x.fillRect(0,600,900,75);
+x.fillStyle='#fff';x.font='bold 34px Arial,sans-serif';x.textAlign='center';
+x.fillText('ToolNest Sample Photo '+(n+1),450,648);
+c.toBlob(function(b){if(!b){cb(null);return;}
+var f;try{f=new File([b],'sample-photo-'+(n+1)+'.jpg',{type:'image/jpeg'});}
+catch(e){f=b;f.name='sample-photo-'+(n+1)+'.jpg';}
+cb(f);},'image/jpeg',0.92);}
+function setupDrop(dropId,inputId,onFile){var drop=document.getElementById(dropId),input=document.getElementById(inputId);if(!drop||!input)return;
+/* No JS input.click(): the drop zone is a <label for=inputId>, so tapping it
+   opens the gallery natively — reliable in mobile WebViews that block
+   programmatic clicks on hidden file inputs. */
+input.addEventListener('change',function(){
+var files=Array.prototype.slice.call(input.files);
+input.value='';
+if(files.length){clearUploadError();onFile(files);}});
+['dragover','dragenter'].forEach(function(e){drop.addEventListener(e,function(ev){ev.preventDefault();drop.classList.add('over');});});
+['dragleave','drop'].forEach(function(e){drop.addEventListener(e,function(ev){ev.preventDefault();drop.classList.remove('over');});});
+drop.addEventListener('drop',function(ev){var files=Array.prototype.slice.call(ev.dataTransfer.files);
+if(files.length){clearUploadError();onFile(files);}});
+var sampleBtn=document.getElementById(inputId.replace(/fileInput$/,'sampleBtn'));
+if(sampleBtn){sampleBtn.addEventListener('click',function(){
+var count=input.multiple?3:1,out=[],done=0;
+for(var i=0;i<count;i++)(function(n){makeSamplePhoto(n,function(f){
+if(f)out[n]=f;done++;
+if(done===count){var files=out.filter(Boolean);
+if(files.length){clearUploadError();onFile(files);}}});})(i);});}}
+function baseName(name){return name.replace(/\.[^.]+$/,'')||'image';}
+function copyText(text,btn){function done(){if(btn){var o=btn.textContent;btn.textContent='Copied ✓';setTimeout(function(){btn.textContent=o;},1600);}}
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(done).catch(function(){fallback();});}else fallback();
+function fallback(){var t=document.createElement('textarea');t.value=text;document.body.appendChild(t);t.select();try{document.execCommand('copy');}catch(e){}t.remove();done();}}
+
+function rr(ctx,x,y,w,h,r){r=Math.min(r,w/2,h/2);ctx.beginPath();ctx.moveTo(x+r,y);
+ctx.arcTo(x+w,y,x+w,y+h,r);ctx.arcTo(x+w,y+h,x,y+h,r);ctx.arcTo(x,y+h,x,y,r);ctx.arcTo(x,y,x+w,y,r);ctx.closePath();}
+function drawCover(ctx,img,x,y,w,h){var s=Math.max(w/img.naturalWidth,h/img.naturalHeight);
+var dw=img.naturalWidth*s,dh=img.naturalHeight*s;ctx.drawImage(img,x+(w-dw)/2,y+(h-dh)/2,dw,dh);}
+function canvasDownload(canvas,name,type,q){canvas.toBlob(function(b){if(b)downloadBlob(b,name);},type||'image/png',q);}
+</script>
+<script>
+function invoiceTotals(items,taxPct,discount){
+var subtotal=items.reduce(function(s,it){return s+(+it.qty||0)*(+it.rate||0);},0);
+var tax=subtotal*(+taxPct||0)/100;
+var total=subtotal+tax-(+discount||0);
+return{subtotal:subtotal,tax:tax,total:total};}
+var items=[{desc:'',qty:1,rate:0}];
+var body=document.getElementById('itemsBody');
+document.getElementById('invDate').value=new Date().toISOString().slice(0,10);
+function money(n){return n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});}
+function escHtml(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+function renderItems(){body.innerHTML='';
+items.forEach(function(it,i){var tr=document.createElement('tr');
+tr.innerHTML='<td><input type="text" data-f="desc" placeholder="Item or service"></td>'+
+'<td><input type="number" data-f="qty" min="0" step="any" style="width:76px"></td>'+
+'<td><input type="number" data-f="rate" min="0" step="any" style="width:110px"></td>'+
+'<td class="amt" style="white-space:nowrap"></td>'+
+'<td><button class="chip" data-del="1">✕</button></td>';
+tr.querySelector('[data-f=desc]').value=it.desc;
+tr.querySelector('[data-f=qty]').value=it.qty;
+tr.querySelector('[data-f=rate]').value=it.rate;
+tr.querySelectorAll('input').forEach(function(inp){
+inp.addEventListener('input',function(){
+var f=inp.getAttribute('data-f');
+items[i][f]=f==='desc'?inp.value:parseFloat(inp.value)||0;
+renderPreview();});});
+tr.querySelector('[data-del]').addEventListener('click',function(){
+items.splice(i,1);if(!items.length)items.push({desc:'',qty:1,rate:0});
+renderItems();renderPreview();});
+body.appendChild(tr);});}
+function invoiceHtml(){
+var cur=document.getElementById('currency').value;
+var t=invoiceTotals(items,document.getElementById('taxPct').value,
+document.getElementById('discount').value);
+var rows=items.map(function(it){
+return '<tr><td>'+escHtml(it.desc||'—')+'</td><td style="text-align:right">'+it.qty+
+'</td><td style="text-align:right">'+money(it.rate)+'</td>'+
+'<td style="text-align:right">'+money(it.qty*it.rate)+'</td></tr>';}).join('');
+var dateVal=document.getElementById('invDate').value;
+var niceDate=dateVal?new Date(dateVal+'T00:00:00').toLocaleDateString('en-GB',
+{day:'numeric',month:'long',year:'numeric'}):'';
+return '<div style="font-family:Inter,Arial,sans-serif;color:#1c2b3a">'+
+'<div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px">'+
+'<div><div style="font-size:1.4rem;font-weight:800;color:#0f2a4a">'+
+escHtml(document.getElementById('bizName').value||'Your Business')+'</div>'+
+'<div style="color:#5b6b7c">'+escHtml(document.getElementById('bizDetail').value)+'</div></div>'+
+'<div style="text-align:right"><div style="font-size:1.6rem;font-weight:800;color:#0e7c86">INVOICE</div>'+
+'<div>'+escHtml(document.getElementById('invNo').value)+'</div>'+
+'<div style="color:#5b6b7c">'+niceDate+'</div></div></div>'+
+'<p style="margin:18px 0 4px;color:#5b6b7c">Bill to</p>'+
+'<p style="font-weight:700;margin:0 0 14px">'+
+escHtml(document.getElementById('clientName').value||'Client')+'</p>'+
+'<table style="width:100%;border-collapse:collapse">'+
+'<thead><tr style="background:#eef4f8"><th style="text-align:left;padding:9px">Description</th>'+
+'<th style="text-align:right;padding:9px">Qty</th><th style="text-align:right;padding:9px">Rate</th>'+
+'<th style="text-align:right;padding:9px">Amount</th></tr></thead><tbody>'+
+rows.replace(/<td>/g,'<td style="padding:9px;border-bottom:1px solid #e2e9f0">')
+.replace(/<td style="text-align:right">/g,'<td style="text-align:right;padding:9px;border-bottom:1px solid #e2e9f0">')+
+'</tbody></table>'+
+'<table style="margin-left:auto;margin-top:14px;border-collapse:collapse;min-width:260px">'+
+'<tr><td style="padding:5px 12px;color:#5b6b7c">Subtotal</td><td style="text-align:right;padding:5px 0">'+cur+' '+money(t.subtotal)+'</td></tr>'+
+(t.tax?'<tr><td style="padding:5px 12px;color:#5b6b7c">Tax ('+document.getElementById('taxPct').value+'%)</td><td style="text-align:right;padding:5px 0">'+cur+' '+money(t.tax)+'</td></tr>':'')+
+((+document.getElementById('discount').value)?'<tr><td style="padding:5px 12px;color:#5b6b7c">Discount</td><td style="text-align:right;padding:5px 0">− '+cur+' '+money(+document.getElementById('discount').value)+'</td></tr>':'')+
+'<tr style="border-top:2px solid #0f2a4a"><td style="padding:9px 12px;font-weight:800;color:#0f2a4a">Total due</td>'+
+'<td style="text-align:right;padding:9px 0;font-weight:800;color:#0f2a4a;font-size:1.1rem">'+cur+' '+money(t.total)+'</td></tr></table>'+
+(document.getElementById('notes').value?
+'<p style="margin-top:20px;color:#5b6b7c">'+escHtml(document.getElementById('notes').value)+'</p>':'')+
+'<p style="margin-top:26px;color:#93a7ba;font-size:.85rem">Thank you for your business.</p></div>';}
+function renderPreview(){
+document.getElementById('preview').innerHTML=invoiceHtml();
+var cur=document.getElementById('currency').value;
+Array.prototype.forEach.call(body.querySelectorAll('tr'),function(tr,i){
+tr.querySelector('.amt').textContent=cur+' '+money(items[i].qty*items[i].rate);});}
+document.getElementById('addItem').addEventListener('click',function(){
+items.push({desc:'',qty:1,rate:0});renderItems();renderPreview();});
+['bizName','bizDetail','clientName','invNo','invDate','currency','taxPct','discount','notes']
+.forEach(function(id){document.getElementById(id).addEventListener('input',renderPreview);});
+document.getElementById('printBtn').addEventListener('click',function(){
+var w=window.open('','_blank');
+if(!w){alert('Please allow pop-ups to print or save the invoice as PDF.');return;}
+w.document.write('<!DOCTYPE html><html><head><title>Invoice '+
+escHtml(document.getElementById('invNo').value)+'</title></head>'+
+'<body style="margin:40px">'+invoiceHtml()+
+'<scr'+'ipt>window.onload=function(){window.print();};</scr'+'ipt></body></html>');
+w.document.close();});
+renderItems();renderPreview();
+</script>
+
+<footer class="site"><div class="foot">
+<div style="max-width:300px"><h4>ToolNest</h4><p style="font-size:.94rem">Free, fast online tools that run entirely in your browser. No sign-up, no uploads, no waiting.</p></div>
+<div><h4>Popular Tools</h4>
+<a href="passport-photo-maker.html">Passport Photo Maker</a>
+<a href="image-to-text-ocr.html">Image to Text (OCR)</a>
+<a href="cgpa-calculator.html">CGPA Calculator</a>
+<a href="urdu-keyboard.html">Urdu Keyboard</a>
+<a href="whatsapp-link-generator.html">WhatsApp Link Generator</a></div>
+<div><h4>Company</h4>
+<a href="about.html">About Us</a>
+<a href="blog.html">Blog &amp; Guides</a>
+<a href="contact.html">Contact</a>
+<a href="privacy-policy.html">Privacy Policy</a>
+<a href="terms.html">Terms of Use</a></div>
+</div>
+<div class="copy"><span>© 2026 ToolNest. All rights reserved.</span><span>Made by Zuni</span></div>
+</footer>
+</body>
+</html>
